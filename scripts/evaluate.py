@@ -8,7 +8,7 @@ import yaml
 from pycocotools.coco import COCO
 from pycocotools.cocoeval import COCOeval
 
-from fruit_cv.detector import CLASSES, COLLECTION_CONFIDENCE, build_result, predict, sha256
+from fruit_cv.detector import CLASSES, COLLECTION_CONFIDENCE, build_result, load_checkpoint, predict, sha256
 from fruit_cv.images import load_image
 from scripts.openimages import load_json, write_json
 
@@ -153,8 +153,6 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--config", type=Path, default=Path("configs/detector.yaml"))
     args = parser.parse_args()
-    from ultralytics import YOLO
-
     config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
     options = {key: config[key] for key in ("imgsz", "nms_iou", "max_det", "device")}
     path = args.dataset / "val-coco.json"
@@ -164,9 +162,7 @@ def main():
     report = {"validation_sha256": sha256(path), "collection_confidence": COLLECTION_CONFIDENCE,
               "matching_iou": 0.50, "inference": options}
     for name, weights in (("baseline", args.baseline), ("trained", args.trained)):
-        if not weights.is_file():
-            raise FileNotFoundError(weights)
-        model = YOLO(str(weights.resolve()))
+        model = load_checkpoint(weights)
         predictions = {}
         for row in coco["images"]:
             image = load_image(args.dataset / "images" / "val" / row["file_name"])

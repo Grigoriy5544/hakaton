@@ -1,7 +1,6 @@
 """Measure a short run or fine-tune YOLO11n on a prepared dataset."""
 import argparse
 import importlib.metadata
-import os
 import platform
 import subprocess
 import time
@@ -9,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-from fruit_cv.detector import CLASSES, sha256
+from fruit_cv.detector import CLASSES, load_checkpoint, sha256
 from scripts.openimages import write_json
 
 
@@ -28,10 +27,7 @@ def main():
         parser.error("Нужны локальные исходные веса, data.yaml и подготовленный manifest.json")
     if args.run.exists():
         parser.error("Укажи новый каталог прогона")
-    os.environ.setdefault("YOLO_AUTOINSTALL", "false")
-
     import torch
-    from ultralytics import YOLO
 
     if args.device == "mps":
         if not torch.backends.mps.is_available():
@@ -59,7 +55,7 @@ def main():
     started = time.monotonic()
     epoch_started = started
     epochs = []
-    model = YOLO(str(args.weights.resolve()), task="detect")
+    model = load_checkpoint(args.weights)
 
     def on_train_epoch_start(_trainer):
         nonlocal epoch_started
@@ -75,7 +71,7 @@ def main():
     try:
         model.train(data=str(args.data.resolve()), project=str(args.run.resolve()), name="fit", **options)
         weights_dir = args.run / "fit" / "weights"
-        best = YOLO(str(weights_dir / "best.pt"))
+        best = load_checkpoint(weights_dir / "best.pt")
         if tuple(best.names.values()) != CLASSES:
             raise RuntimeError(f"Веса имеют другой набор классов: {best.names}")
         record["weights_sha256"] = {name: sha256(weights_dir / name) for name in ("best.pt", "last.pt")}

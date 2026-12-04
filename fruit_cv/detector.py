@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from hashlib import file_digest
 from math import isfinite
+import os
 from pathlib import Path
 from threading import Lock
 
@@ -54,6 +55,17 @@ def sha256(path: Path) -> str:
         return file_digest(file, "sha256").hexdigest()
 
 
+def load_checkpoint(path: Path):
+    """Load a local checkpoint with Ultralytics network features disabled."""
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    os.environ.setdefault("YOLO_OFFLINE", "true")
+    os.environ.setdefault("YOLO_AUTOINSTALL", "false")
+    from ultralytics import YOLO
+
+    return YOLO(str(path.resolve()), task="detect")
+
+
 def predict(model, image, *, imgsz, nms_iou, max_det, device):
     """Collect target classes after class-aware NMS, using the checkpoint's names."""
     available = {idx: label for idx, label in model.names.items() if label in CLASS_IDS}
@@ -92,14 +104,12 @@ def build_result(image, candidates, confidence, model_version):
 
 @lru_cache(maxsize=1)
 def _load_detector():
-    from ultralytics import YOLO
-
     config = read_config()
     if not config.weights.is_file():
         raise DetectorError(f"Файл весов отсутствует: {config.weights}")
     if sha256(config.weights) != config.weights_sha256:
         raise DetectorError(f"Контрольная сумма весов не совпала: {config.weights}")
-    model = YOLO(str(config.weights), task="detect")
+    model = load_checkpoint(config.weights)
     if tuple(model.names.values()) != CLASSES:
         raise DetectorError(f"Классы весов не совпали с контрактом: {model.names}")
     return model, config
