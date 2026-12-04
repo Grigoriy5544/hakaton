@@ -1,11 +1,17 @@
 [project]
-name = "fruit-inventory"
+name = "hakaton-fruit-cv"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
-dependencies = ["pillow>=11,<13", "streamlit>=1.55,<2"]
+dependencies = [
+  "pillow>=11,<13",
+  "streamlit>=1.55,<2",
+  "ultralytics>=8.3,<9",
+  "pyyaml>=6",
+  "pycocotools>=2.0.8",
+]
 
 [dependency-groups]
-dev = ["pytest>=8,<10"]
+dev = ["pytest>=8,<10", "imagehash>=4.3"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

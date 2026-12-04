@@ -104,6 +104,7 @@ def test_demo_failure_and_unavailable_package(monkeypatch, image):
 
 def test_real_adapter_uses_supplied_loader_and_detector(monkeypatch, image):
     supplied = types.ModuleType("fruit_cv")
+    supplied.DetectorError = type("DetectorError", (RuntimeError,), {})
     loaders = types.ModuleType("fruit_cv.images")
     loaders.load_image = lambda stream: ImageOps.mirror(read_photo(stream.read()))
     expected = demo.detect(image, "empty")

@@ -46,7 +46,7 @@ def analyze(uploaded_file, preview, scene=None):
         result = demo.detect(image, scene)
     else:
         try:
-            from fruit_cv import detect
+            from fruit_cv import DetectorError, detect
             from fruit_cv.images import load_image
         except ImportError as exc:
             raise DetectorUnavailable("Модуль распознавания недоступен. Проверьте установку fruit_cv.") from exc
@@ -56,4 +56,8 @@ def analyze(uploaded_file, preview, scene=None):
             result = detect(image)
         except FileNotFoundError as exc:
             raise DetectorUnavailable("Файлы модели не найдены. Проверьте веса и конфигурацию детектора.") from exc
+        except DetectorError as exc:
+            raise DetectorUnavailable(
+                "Не удалось запустить модель. Проверьте файл весов, его SHA-256 и настройки детектора."
+            ) from exc
     return image, validate(result, image.size)

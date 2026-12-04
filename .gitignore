@@ -18,3 +18,8 @@ datasets/
 *.png
 !fruit_app/assets/*.png
 !docs/screenshots/*.png
+runs/
+results/
+.DS_Store
+.idea/
+*.zip

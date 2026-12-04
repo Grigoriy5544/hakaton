@@ -22,6 +22,11 @@ def read_photo(data: bytes) -> Image.Image:
             return ImageOps.exif_transpose(source).convert("RGB")
     except ImageError:
         raise
+    except ModuleNotFoundError as exc:
+        # Ultralytics tries its optional HEIF decoder after an unrecognizable file.
+        if exc.name != "pi_heif":
+            raise
+        raise ImageError("Не удалось открыть фотографию. Выберите исправный JPEG или PNG.") from exc
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError) as exc:
         raise ImageError("Не удалось открыть фотографию. Выберите исправный JPEG или PNG.") from exc
 
