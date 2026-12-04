@@ -1,12 +1,14 @@
 import logging
 import os
+import sqlite3
 import sys
+from datetime import datetime
 from pathlib import Path
 from uuid import uuid4
 
 import streamlit as st
 
-from fruit_app import demo
+from fruit_app import demo, storage
 from fruit_app.catalog import FRUITS
 from fruit_app.detector import DetectorUnavailable, analyze
 from fruit_app.imaging import ImageError, annotate, png_bytes, read_photo
@@ -87,11 +89,59 @@ def analysis_page():
                     st.rerun()
         else:
             counters(state["result"])
+            if state.get("saved"):
+                st.success("Анализ сохранён в истории.")
+            elif st.button("Сохранить анализ", type="primary", width="stretch"):
+                try:
+                    storage.save(DB, state["id"], filename, state["result"], {},
+                                 state["data"], state["marked"])
+                except (OSError, sqlite3.Error):
+                    LOG.exception("Ошибка сохранения в SQLite")
+                    st.error("Сохранить анализ не удалось. Проверьте свободное место и доступ к папке базы.")
+                else:
+                    state["saved"] = True
+                    st.rerun()
     with photo:
         st.image(state.get("marked", state["preview"]), width="stretch")
         width, height = state["preview"].size
         st.caption(f"{filename} · {width} × {height} пикс.")
 
 
+def local_time(row):
+    return datetime.fromisoformat(row["saved_at"]).astimezone().strftime("%d.%m.%Y %H:%M")
+
+
+def history_page():
+    try:
+        rows = storage.records(DB)
+        if not rows:
+            st.info("История пока пуста. Сохраните результат на экране «Анализ».")
+            return
+        listing, selected = st.columns([1, 1.8], gap="large")
+        with listing:
+            st.subheader("Сохранённые анализы")
+            entries = {row["id"]: row for row in rows}
+
+            def title(record_id):
+                row = entries[record_id]
+                return f'{local_time(row)} · {row["filename"]} · {sum(row["counts"].values())} шт.'
+
+            record_id = st.radio("Выберите запись", list(entries), format_func=title)
+            row = entries[record_id]
+        with selected:
+            st.image(storage.photo(DB, record_id), width="stretch")
+            st.caption(f'{row["filename"]} · {row["width"]} × {row["height"]} пикс. · {local_time(row)}')
+            if row["model_version"] == "mock-v1":
+                st.caption("Тестовый режим · контрольные рамки")
+            counters(row)
+    except (sqlite3.Error, OSError, ValueError, LookupError):
+        LOG.exception("Ошибка чтения истории")
+        st.error("Не удалось открыть историю. Проверьте доступ к базе данных.")
+
+
 st.title("Фотоучёт фруктов")
-analysis_page()
+page = st.radio("Раздел", ("Анализ", "История"), horizontal=True, label_visibility="collapsed")
+if page == "История":
+    history_page()
+else:
+    analysis_page()
