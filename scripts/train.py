@@ -53,7 +53,7 @@ def main():
     }
     write_json(args.run / "run_manifest.json", record)
     started = time.monotonic()
-    epoch_started = started
+    epoch_started = None
     epochs = []
     model = load_checkpoint(args.weights)
 
@@ -62,7 +62,11 @@ def main():
         epoch_started = time.monotonic()
 
     def on_fit_epoch_end(trainer):
+        nonlocal epoch_started
+        if epoch_started is None:
+            return
         duration = time.monotonic() - epoch_started
+        epoch_started = None
         epochs.append(duration)
         print(f"epoch={trainer.epoch + 1} seconds={duration:.2f}", flush=True)
 
