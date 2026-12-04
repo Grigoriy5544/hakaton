@@ -13,11 +13,23 @@ result = detect(load_image(uploaded_file))
 
 Настройки `fruit-yolo11n-v1` зафиксированы в `configs/detector.yaml`. Путь к весам отсчитывается от файла конфига. Скопируйте `model/fruit-yolo11n-v1.pt` из комплекта в `weights/fruit-yolo11n-v1.pt`. Выполните `shasum -a 256 weights/fruit-yolo11n-v1.pt` и сравните результат с `9c379de1dc52a03d17494688ba2b5fdd88e35c9bdd60156334259d14de691a88`.
 
-Для контрольного запуска скопируйте изображения из `integration/check/` комплекта в `data/check/`. Сравните результаты с `integration/expected_batch.json`.
+Для контрольного запуска скопируйте изображения из `integration/check/` комплекта в `data/check/`. Установите зависимости в чистом клоне с Python 3.12 и запустите CLI из корня проекта.
 
 ```bash
 uv sync --locked
 uv run --locked python -m fruit_cv.cli --input data/check --output results/check.json
 ```
 
+Для `sample.jpg` ожидается `"status": "ok"`, версия `fruit-yolo11n-v1` и счётчики `{"apple": 2, "banana": 0, "pear": 1, "orange": 0}`. Полный ответ детектора на этот кадр лежит в `integration/expected_result.json`, а эталон всей папки в `integration/expected_batch.json` внутри ZIP. Метрики и сведения о проверочной выборке приведены в [отчёте](results.md).
+
 CLI создаёт запись `file`, `status`, `result` для каждого JPEG или PNG в корне папки. Для повреждённого файла создаётся запись со статусом `error` и текстом ошибки. При наличии ошибок код завершения ненулевой. После передачи сравните результат CLI и Streamlit на контрольном изображении с фактическим JSON модели. На одной машине размеры, классы, счётчики и рамки должны совпасть. При проверке на разных машинах допускайте погрешность только в значениях с плавающей точкой.
+
+## Воскресный прогон
+
+Поместите 100 конкурсных изображений непосредственно в `data/competition/`. Используйте зафиксированные веса, порог и конфиг v1.
+
+```bash
+uv run --locked python -m fruit_cv.cli --input data/competition --output results/competition-v1.json
+```
+
+Перед отправкой проверьте, что в JSON ровно 100 записей с уникальными именами и статусом `ok`. Этот JSON использует внутренний формат проекта. После получения официальной спецификации организаторов подготовьте отдельный экспортёр.
