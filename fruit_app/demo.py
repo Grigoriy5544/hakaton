@@ -1,5 +1,7 @@
 """Контрольные сцены. Геометрия известна до запуска тестового адаптера."""
+from functools import lru_cache
 from math import ceil
+from pathlib import Path
 from PIL import Image, ImageDraw
 
 from .catalog import FRUITS
@@ -14,6 +16,12 @@ SCENES = {
 }
 
 
+@lru_cache(maxsize=4)
+def sprite(label):
+    with Image.open(Path(__file__).with_name("assets") / f"{label}.png") as source:
+        return source.convert("RGBA")
+
+
 def layout(scene, size):
     width, height = size
     labels = SCENES[scene][1]
@@ -23,42 +31,24 @@ def layout(scene, size):
     for i, label in enumerate(labels):
         cx = width * .06 + (i % cols + .5) * cell_w
         cy = height * .11 + (i // cols + .5) * cell_h
-        radius = min(cell_w * .38, cell_h * .40)
-        yield label, [max(0, int(cx - radius)), max(0, int(cy - radius)),
-                      min(width, ceil(cx + radius)), min(height, ceil(cy + radius))]
+        obj = sprite(label)
+        scale = min(cell_w * .80 / obj.width, cell_h * .84 / obj.height)
+        w, h = max(1, round(obj.width * scale)), max(1, round(obj.height * scale))
+        x = max(0, min(width - w, round(cx - w / 2)))
+        y = max(0, min(height - h, round(cy - h / 2)))
+        yield label, [x, y, x + w, y + h]
 
 
-def control_image(scene, size=(1000, 560)):
-    image = Image.new("RGB", size, "#e7e1d6")
+def control_image(scene, size=(1000, 480)):
+    image = Image.new("RGB", size, "#e1dbd0")
     draw = ImageDraw.Draw(image)
     width, height = size
-    draw.rounded_rectangle((12, 12, width - 12, height - 12), radius=38,
-                           fill="#f7f3e8", outline="#cbbfa9", width=5)
+    for inset, fill in [(10, "#c8bfaa"), (13, "#f7f3e8"), (26, "#e3daca"), (29, "#f4efe4")]:
+        draw.rounded_rectangle((inset, inset, width - inset, height - inset),
+                               radius=35, fill=fill)
     for label, (x, y, right, bottom) in layout(scene, size):
-        w, h = right - x, bottom - y
-        def points(coords):
-            return [(x + a*w, y + b*h) for a, b in coords]
-        if label == "banana":
-            draw.polygon(points([(0,.34),(.14,.57),(.36,.66),(.61,.60),(.80,.41),
-                                 (.91,.16),(1,0),(.98,.37),(.86,.65),(.64,.88),
-                                 (.36,1),(.14,.87),(.03,.65)]), fill="#e6b943")
-            draw.line(points([(.05,.46),(.22,.72),(.43,.78),(.66,.68),(.84,.48)]),
-                      fill="#f6d567", width=3)
-        elif label == "pear":
-            draw.polygon(points([(.46,.13),(.65,.12),(.69,.44),(.92,.66),(.96,.82),
-                                 (.81,.96),(.36,1),(.08,.88),(.02,.71),(.19,.51),
-                                 (.34,.36)]), fill="#a2b857")
-            draw.line(points([(.53,.19),(.61,0)]), fill="#665035", width=5)
-        elif label == "apple":
-            draw.ellipse(points([(0,.16),(.73,1)]), fill="#c74a46")
-            draw.ellipse(points([(.28,.11),(1,.99)]), fill="#c74a46")
-            draw.ellipse(points([(.13,.25),(.25,.43)]), fill="#e98374")
-            draw.line(points([(.49,.24),(.54,.02)]), fill="#684633", width=5)
-            draw.ellipse(points([(.54,.01),(.84,.14)]), fill="#497a43")
-        else:
-            draw.ellipse((x,y,right,bottom), fill="#e59437")
-            draw.ellipse(points([(.18,.16),(.33,.31)]), fill="#f2bc74")
-            draw.ellipse(points([(.49,.02),(.58,.08)]), fill="#768145")
+        obj = sprite(label).resize((right - x, bottom - y), Image.Resampling.LANCZOS)
+        image.paste(obj, (x, y), obj)
     return image
 
 

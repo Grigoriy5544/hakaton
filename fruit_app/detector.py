@@ -1,4 +1,3 @@
-from io import BytesIO
 from math import isfinite
 
 from . import demo
@@ -41,7 +40,7 @@ def validate(result, size):
     return result
 
 
-def analyze(data, preview, scene=None):
+def analyze(uploaded_file, preview, scene=None):
     if scene is not None:
         image = preview
         result = demo.detect(image, scene)
@@ -52,7 +51,8 @@ def analyze(data, preview, scene=None):
         except ImportError as exc:
             raise DetectorUnavailable("Модуль распознавания недоступен. Проверьте установку fruit_cv.") from exc
         try:
-            image = load_image(BytesIO(data))
+            uploaded_file.seek(0)
+            image = load_image(uploaded_file)
             result = detect(image)
         except FileNotFoundError as exc:
             raise DetectorUnavailable("Файлы модели не найдены. Проверьте веса и конфигурацию детектора.") from exc

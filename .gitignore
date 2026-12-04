@@ -13,3 +13,8 @@ datasets/
 .env
 .env.*
 *.log
+*.jpg
+*.jpeg
+*.png
+!fruit_app/assets/*.png
+!docs/screenshots/*.png

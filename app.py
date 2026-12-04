@@ -33,9 +33,11 @@ def counters(result):
     counts = result["counts"]
     total = sum(counts.values())
     st.subheader(f"Всего фруктов · {total}" if total else "Фрукты не обнаружены")
-    for label, fruit in FRUITS.items():
-        st.html(f'<div class="fruit-row"><span><i style="background:{fruit.color}"></i>'
-                f'{fruit.plural}</span><b>{counts[label]}</b></div>')
+    st.html("".join(
+        f'<div class="fruit-row"><span><i style="background:{fruit.color}"></i>'
+        f'{fruit.plural}</span><b>{counts[label]}</b></div>'
+        for label, fruit in FRUITS.items()
+    ))
 
 
 def nutrition_panel(values):
@@ -50,10 +52,13 @@ def nutrition_panel(values):
 def analysis_page():
     scene = None
     if DEMO:
-        st.info("Тестовый режим. Рамки и счётчики заданы выбранным сценарием.")
-        scene = st.selectbox("Контрольный сценарий", list(demo.SCENES),
-                             format_func=lambda key: demo.SCENES[key][0])
-    uploaded = st.file_uploader("Загрузите фотографию лотка", type=["jpg", "jpeg", "png"])
+        st.caption("**Тестовый режим** · Рамки и счётчики заданы выбранным сценарием.")
+        files, scenarios = st.columns([1.7, 1], gap="large")
+        scene = scenarios.selectbox("Контрольный сценарий", list(demo.SCENES),
+                                    format_func=lambda key: demo.SCENES[key][0])
+        uploaded = files.file_uploader("Загрузите фотографию лотка")
+    else:
+        uploaded = st.file_uploader("Загрузите фотографию лотка")
     if uploaded is not None:
         key = (uploaded.file_id, scene)
         filename = uploaded.name
@@ -70,6 +75,8 @@ def analysis_page():
         st.session_state.analysis = state
         data = uploaded.getvalue() if uploaded is not None else control_png(scene)
         try:
+            if Path(filename).suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+                raise ImageError("Выберите фотографию в формате JPEG или PNG.")
             state.update(preview=read_photo(data), data=data)
         except ImageError as exc:
             LOG.warning("Ошибка чтения изображения", exc_info=True)
@@ -87,7 +94,7 @@ def analysis_page():
             if st.button("Запустить анализ", type="primary", width="stretch"):
                 try:
                     with st.spinner("Обрабатываем изображение…"):
-                        image, result = analyze(state["data"], state["preview"], scene)
+                        image, result = analyze(uploaded, state["preview"], scene)
                         marked = png_bytes(annotate(image, result))
                     state.update(result=result, marked=marked, id=str(uuid4()),
                                  nutrition=estimate(result["counts"]))
@@ -158,8 +165,11 @@ def history_page():
         st.error("Не удалось открыть историю. Проверьте доступ к базе данных.")
 
 
-st.title("Фотоучёт фруктов")
-page = st.radio("Раздел", ("Анализ", "История"), horizontal=True, label_visibility="collapsed")
+heading, navigation = st.columns([2, 1], vertical_alignment="center")
+heading.title("Фотоучёт фруктов")
+page = navigation.radio("Раздел", ("Анализ", "История"), horizontal=True,
+                        key="navigation", label_visibility="collapsed")
+st.divider()
 if page == "История":
     history_page()
 else:

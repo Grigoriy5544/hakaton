@@ -1,5 +1,6 @@
 from functools import lru_cache
 from io import BytesIO
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -27,23 +28,18 @@ def read_photo(data: bytes) -> Image.Image:
 
 @lru_cache(maxsize=32)
 def label_font(size):
-    for name in ("DejaVuSans.ttf", "arial.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf"):
-        try:
-            return ImageFont.truetype(name, size)
-        except OSError:
-            continue
-    return ImageFont.load_default(size=size)
+    return ImageFont.truetype(Path(__file__).with_name("assets") / "DejaVuSans.ttf", size)
 
 
 def annotate(image, result):
     canvas = image.copy()
     draw = ImageDraw.Draw(canvas)
     scale = max(1, round(min(image.size) / 260))
-    font = label_font(max(12, round(min(image.size) / 30)))
+    font = label_font(max(12, round(min(image.size) / 23)))
     for detection in result["detections"]:
         fruit = FRUITS[detection["label"]]
         x1, y1, x2, y2 = detection["bbox_xyxy"]
-        draw.rectangle((x1, y1, min(x2, image.width - 1), min(y2, image.height - 1)),
+        draw.rectangle((int(x1), int(y1), min(int(x2), image.width - 1), min(int(y2), image.height - 1)),
                        outline=fruit.color, width=scale)
         text = f'{fruit.singular} {detection["confidence"]:.0%}'
         left, top, right, bottom = draw.textbbox((0, 0), text, font=font)
