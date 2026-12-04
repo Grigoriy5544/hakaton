@@ -115,7 +115,8 @@ def analysis_page():
 
     photo, details = st.columns([1.7, 1], gap="large")
     with photo:
-        st.image(state.get("marked", state["preview"]), width="stretch")
+        st.image(state.get("marked", state["preview"]), width="stretch",
+                 output_format="PNG" if "marked" in state else "auto")
         width, height = state["preview"].size
         st.caption(f"{filename} · {width} × {height} пикс.")
         if "result" in state and not state.get("saved"):
@@ -179,7 +180,7 @@ def history_page():
             st.download_button("Скачать всю историю в JSON", export_json(rows),
                                "fruit-history.json", "application/json", on_click="ignore")
         with selected:
-            st.image(storage.photo(DB, record_id), width="stretch")
+            st.image(storage.photo(DB, record_id), width="stretch", output_format="PNG")
             st.caption(f'{row["filename"]} · {row["width"]} × {row["height"]} пикс. · {local_time(row)}')
             if row["model_version"] == "mock-v1":
                 st.caption("Тестовый режим · контрольные рамки")
