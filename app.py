@@ -13,6 +13,7 @@ from fruit_app.catalog import FRUITS
 from fruit_app.detector import DetectorUnavailable, analyze
 from fruit_app.export import export_json
 from fruit_app.imaging import ImageError, annotate, png_bytes, read_photo
+from fruit_app.nutrition import estimate
 
 LOG = logging.getLogger("fruit_app")
 ROOT = Path(__file__).resolve().parent
@@ -35,6 +36,15 @@ def counters(result):
     for label, fruit in FRUITS.items():
         st.html(f'<div class="fruit-row"><span><i style="background:{fruit.color}"></i>'
                 f'{fruit.plural}</span><b>{counts[label]}</b></div>')
+
+
+def nutrition_panel(values):
+    with st.expander("Масса и КБЖУ", expanded=True):
+        st.markdown(f'**{values["mass_g"]:.0f} г** · **{values["kcal"]:.0f} ккал**')
+        st.text(f'Белки {values["protein_g"]:.1f} г  ·  Жиры {values["fat_g"]:.1f} г\n'
+                f'Углеводы {values["carbs_g"]:.1f} г'.replace(".", ","))
+        st.caption("Приблизительно, по среднему весу плода. Модель считает фрукты. "
+                   "[Справочник USDA на 100 г](https://fdc.nal.usda.gov/download-datasets/)")
 
 
 def analysis_page():
@@ -79,7 +89,8 @@ def analysis_page():
                     with st.spinner("Обрабатываем изображение…"):
                         image, result = analyze(state["data"], state["preview"], scene)
                         marked = png_bytes(annotate(image, result))
-                    state.update(result=result, marked=marked, id=str(uuid4()))
+                    state.update(result=result, marked=marked, id=str(uuid4()),
+                                 nutrition=estimate(result["counts"]))
                 except DetectorUnavailable as exc:
                     LOG.exception("Детектор недоступен")
                     st.error(str(exc))
@@ -90,11 +101,12 @@ def analysis_page():
                     st.rerun()
         else:
             counters(state["result"])
+            nutrition_panel(state["nutrition"])
             if state.get("saved"):
                 st.success("Анализ сохранён в истории.")
             elif st.button("Сохранить анализ", type="primary", width="stretch"):
                 try:
-                    storage.save(DB, state["id"], filename, state["result"], {},
+                    storage.save(DB, state["id"], filename, state["result"], state["nutrition"],
                                  state["data"], state["marked"])
                 except (OSError, sqlite3.Error):
                     LOG.exception("Ошибка сохранения в SQLite")
@@ -137,6 +149,8 @@ def history_page():
             if row["model_version"] == "mock-v1":
                 st.caption("Тестовый режим · контрольные рамки")
             counters(row)
+            if row["nutrition"]:
+                nutrition_panel(row["nutrition"])
             st.download_button("Скачать запись в JSON", export_json(row),
                                f"fruit-{record_id}.json", "application/json", on_click="ignore")
     except (sqlite3.Error, OSError, ValueError, LookupError):
