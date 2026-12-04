@@ -13,7 +13,7 @@ from fruit_app.catalog import FRUITS
 from fruit_app.detector import DetectorUnavailable, analyze
 from fruit_app.export import export_json
 from fruit_app.imaging import ImageError, annotate, png_bytes, read_photo
-from fruit_app.nutrition import estimate
+from fruit_app.nutrition import SOURCE, SOURCE_URL, calculate_portion
 
 LOG = logging.getLogger("fruit_app")
 ROOT = Path(__file__).resolve().parent
@@ -40,13 +40,40 @@ def counters(result):
     ))
 
 
-def nutrition_panel(values):
+def quantity(value):
+    return f"{value:.2f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
+def portion_inputs(state):
+    st.subheader("Масса порции")
+    st.caption("Введите вес съедобной части каждого вида в граммах. Для отсутствующих в порции оставьте 0.")
+    columns = st.columns(2)
+    masses = {}
+    previous = state.get("nutrition", {}).get("masses_g", {})
+    for i, (label, fruit) in enumerate(FRUITS.items()):
+        masses[label] = columns[i % 2].number_input(
+            f"{fruit.plural}, г", min_value=0.0, max_value=float(2**53 - 1),
+            value=float(previous.get(label, 0)),
+            step=1.0, format="%.2f", key=f"mass-{state['id']}-{label}",
+        )
+    return calculate_portion(masses)
+
+
+def nutrition_panel(values, *, saved):
     with st.expander("Масса и КБЖУ", expanded=True):
-        st.markdown(f'**{values["mass_g"]:.0f} г** · **{values["kcal"]:.0f} ккал**')
-        st.text(f'Белки {values["protein_g"]:.1f} г  ·  Жиры {values["fat_g"]:.1f} г\n'
-                f'Углеводы {values["carbs_g"]:.1f} г'.replace(".", ","))
-        st.caption("Приблизительно, по среднему весу плода. Модель считает фрукты. "
-                   "[Справочник USDA на 100 г](https://fdc.nal.usda.gov/download-datasets/)")
+        st.markdown(f'**{quantity(values["mass_g"])} г** · **{quantity(values["kcal"])} ккал**')
+        st.text(f'Белки {quantity(values["protein_g"])} г · Жиры {quantity(values["fat_g"])} г\n'
+                f'Углеводы {quantity(values["carbs_g"])} г')
+        if values.get("method") == "manual":
+            if saved:
+                st.caption("Введённая масса: " + " · ".join(
+                    f"{fruit.plural.lower()} {quantity(values['masses_g'][label])} г"
+                    for label, fruit in FRUITS.items()
+                ))
+        else:
+            st.caption("В этой записи использована средняя масса плода.")
+        st.caption(f'Справочные значения на 100 г: '
+                   f'[{values.get("source", SOURCE)}]({values.get("source_url", SOURCE_URL)}).')
 
 
 def analysis_page():
@@ -87,6 +114,12 @@ def analysis_page():
         return
 
     photo, details = st.columns([1.7, 1], gap="large")
+    with photo:
+        st.image(state.get("marked", state["preview"]), width="stretch")
+        width, height = state["preview"].size
+        st.caption(f"{filename} · {width} × {height} пикс.")
+        if "result" in state and not state.get("saved"):
+            state["nutrition"] = portion_inputs(state)
     with details:
         if "result" not in state:
             st.subheader("Фотография готова")
@@ -96,8 +129,7 @@ def analysis_page():
                     with st.spinner("Обрабатываем изображение…"):
                         image, result = analyze(uploaded, state["preview"], scene)
                         marked = png_bytes(annotate(image, result))
-                    state.update(result=result, marked=marked, id=str(uuid4()),
-                                 nutrition=estimate(result["counts"]))
+                    state.update(result=result, marked=marked, id=str(uuid4()))
                 except DetectorUnavailable as exc:
                     LOG.exception("Детектор недоступен")
                     st.error(str(exc))
@@ -108,7 +140,7 @@ def analysis_page():
                     st.rerun()
         else:
             counters(state["result"])
-            nutrition_panel(state["nutrition"])
+            nutrition_panel(state["nutrition"], saved=state.get("saved", False))
             if state.get("saved"):
                 st.success("Анализ сохранён в истории.")
             elif st.button("Сохранить анализ", type="primary", width="stretch"):
@@ -121,10 +153,6 @@ def analysis_page():
                 else:
                     state["saved"] = True
                     st.rerun()
-    with photo:
-        st.image(state.get("marked", state["preview"]), width="stretch")
-        width, height = state["preview"].size
-        st.caption(f"{filename} · {width} × {height} пикс.")
 
 
 def local_time(row):
@@ -157,7 +185,7 @@ def history_page():
                 st.caption("Тестовый режим · контрольные рамки")
             counters(row)
             if row["nutrition"]:
-                nutrition_panel(row["nutrition"])
+                nutrition_panel(row["nutrition"], saved=True)
             st.download_button("Скачать запись в JSON", export_json(row),
                                f"fruit-{record_id}.json", "application/json", on_click="ignore")
     except (sqlite3.Error, OSError, ValueError, LookupError):

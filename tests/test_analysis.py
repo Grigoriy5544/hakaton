@@ -10,7 +10,7 @@ from fruit_app import demo
 from fruit_app.catalog import FRUITS
 from fruit_app.detector import DetectorUnavailable, analyze, validate
 from fruit_app.imaging import ImageError, annotate, read_photo
-from fruit_app.nutrition import estimate
+from fruit_app.nutrition import calculate_portion
 
 
 def encoded(image, fmt="PNG", **settings):
@@ -124,10 +124,17 @@ def test_real_adapter_uses_supplied_loader_and_detector(monkeypatch, image):
 
 
 def test_nutrition():
-    counts = dict.fromkeys(FRUITS, 0)
-    assert set(estimate(counts).values()) == {0}
-    counts["banana"] = 1
-    assert estimate(counts) == {"mass_g": 118, "kcal": 105.02, "protein_g": 1.29,
-                                "fat_g": .39, "carbs_g": 26.95}
-    counts["apple"] = 2
-    assert estimate(counts)["kcal"] == 294.30
+    masses = {"apple": 150, "banana": 80, "pear": 75.5, "orange": 100}
+    result = calculate_portion(masses)
+    assert result["masses_g"] == masses
+    assert result["method"] == "manual"
+    assert "USDA" in result["source"]
+    assert [result[k] for k in ("mass_g", "kcal", "protein_g", "fat_g", "carbs_g")] == [
+        405.5, 239.24, 2.47, 0.74, 62.24,
+    ]
+
+
+@pytest.mark.parametrize("value", [-1, float("inf"), float("nan"), True])
+def test_invalid_portion(value):
+    with pytest.raises(ValueError):
+        calculate_portion({**dict.fromkeys(FRUITS, 0), "apple": value})

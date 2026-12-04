@@ -6,7 +6,7 @@ import pytest
 from fruit_app import demo, storage
 from fruit_app.export import export_json
 from fruit_app.imaging import annotate, png_bytes
-from fruit_app.nutrition import estimate
+from fruit_app.nutrition import calculate_portion
 
 
 def test_persistence_history_and_exports(tmp_path):
@@ -17,7 +17,8 @@ def test_persistence_history_and_exports(tmp_path):
         image = demo.control_image(scene)
         raw = png_bytes(image)
         result = demo.detect(image, scene)
-        nutrition = estimate(result["counts"])
+        masses = dict.fromkeys(result["counts"], 0 if scene == "empty" else 85)
+        nutrition = calculate_portion(masses)
         marked = png_bytes(annotate(image, result))
         args = path, scene, "Кухня.png", result, nutrition, raw, marked
         storage.save(*args)
