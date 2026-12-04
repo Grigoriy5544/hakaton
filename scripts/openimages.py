@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 import random
+import re
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -34,11 +35,14 @@ def interleave(queues):
     return list(dict.fromkeys(item for row in zip_longest(*queues) for item in row if item))
 
 
-def select(root, split_filter=None):
+def select(root, split_filter=None, extend=False):
     raw = root / "raw"
     classes = {row["DisplayName"]: row["LabelName"] for row in read_csv(raw / "classes.csv")}
     targets = {classes[name]: label for name, label in TARGETS.items()}
     negatives = {classes[name]: name for name in NEGATIVE_CANDIDATES}
+    path = root / "candidates.json"
+    prior = load_json(path) if path.exists() else []
+    seen = {row["id"] for row in prior} if extend else set()
     candidates = []
     for split in (split_filter,) if split_filter else SPLITS:
         rng = random.Random(42)
@@ -56,7 +60,7 @@ def select(root, split_filter=None):
             elif category in negatives:
                 backgrounds[image_id].add(negatives[category])
 
-        eligible = set(boxes) | set(backgrounds)
+        eligible = (set(boxes) | set(backgrounds)) - seen
         metadata = {}
         for row in read_csv(raw / f"{split}-images.csv"):
             image_id = row["ImageID"]
@@ -75,9 +79,22 @@ def select(root, split_filter=None):
                 not 2 <= sum(b["label"] == label for b in boxes[i]) <= 6,
                 len(boxes[i]) > 12,
             ))
-            positive_queues.append(ids[: (90 if split == "train" else 45)])
+            if extend:
+                # Extra candidates favor clear, larger instances and descriptive titles.
+                title = re.compile(rf"\b{label}s?\b", re.IGNORECASE)
+                ids = [i for i in ids if not any(
+                    set(b["flags"]) & {"IsGroupOf", "IsDepiction", "IsInside"}
+                    for b in boxes[i]
+                )]
+                ids.sort(key=lambda i: (
+                    not bool(title.search(metadata[i]["Title"])),
+                    any(b["flags"] for b in boxes[i]),
+                    len(boxes[i]) > 4,
+                    -max((b["xyxy"][2] - b["xyxy"][0]) * (b["xyxy"][3] - b["xyxy"][1]) for b in boxes[i]),
+                ))
+            positive_queues.append(ids[: (55 if extend else 90 if split == "train" else 45)])
         negative_queues = []
-        for label in NEGATIVE_CANDIDATES:
+        for label in () if extend else NEGATIVE_CANDIDATES:
             ids = [
                 i for i in sorted((backgrounds.keys() & metadata.keys()) - boxes.keys())
                 if label in backgrounds[i]
@@ -105,9 +122,10 @@ def select(root, split_filter=None):
                 "background_labels": sorted(backgrounds.get(image_id, ())),
             })
         print(split, Counter({k: sum(any(b["label"] == k for b in v) for v in boxes.values()) for k in targets.values()}))
-    path = root / "candidates.json"
-    if split_filter and path.exists():
-        candidates.extend(row for row in load_json(path) if row["source_split"] != split_filter)
+    if extend:
+        candidates = prior + candidates
+    elif split_filter:
+        candidates.extend(row for row in prior if row["source_split"] != split_filter)
     write_json(path, candidates)
     print(f"{len(candidates)} candidates")
 
@@ -190,6 +208,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     choose = commands.add_parser("select")
     choose.add_argument("--split", choices=SPLITS)
+    choose.add_argument("--extend", action="store_true")
     get = commands.add_parser("download")
     get.add_argument("--limit", type=int)
     get.add_argument("--split", choices=SPLITS)
@@ -197,7 +216,7 @@ def main():
     review.add_argument("--per-page", type=int, default=16)
     args = parser.parse_args()
     if args.command == "select":
-        select(args.root, args.split)
+        select(args.root, args.split, args.extend)
     elif args.command == "download":
         return download(args.root, args.limit, args.split)
     else:
