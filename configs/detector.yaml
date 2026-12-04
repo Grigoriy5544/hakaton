@@ -1,0 +1,9 @@
+# Seal only after evaluation on the fixed validation split.
+weights: ../weights/fruit-yolo11n-v1.pt
+weights_sha256: null
+model_version: fruit-yolo11n-v1
+imgsz: 640
+confidence: null
+nms_iou: 0.60
+max_det: 100
+device: cpu
