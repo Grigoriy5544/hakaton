@@ -11,6 +11,7 @@ import streamlit as st
 from fruit_app import demo, storage
 from fruit_app.catalog import FRUITS
 from fruit_app.detector import DetectorUnavailable, analyze
+from fruit_app.export import export_json
 from fruit_app.imaging import ImageError, annotate, png_bytes, read_photo
 
 LOG = logging.getLogger("fruit_app")
@@ -128,12 +129,16 @@ def history_page():
 
             record_id = st.radio("Выберите запись", list(entries), format_func=title)
             row = entries[record_id]
+            st.download_button("Скачать всю историю в JSON", export_json(rows),
+                               "fruit-history.json", "application/json", on_click="ignore")
         with selected:
             st.image(storage.photo(DB, record_id), width="stretch")
             st.caption(f'{row["filename"]} · {row["width"]} × {row["height"]} пикс. · {local_time(row)}')
             if row["model_version"] == "mock-v1":
                 st.caption("Тестовый режим · контрольные рамки")
             counters(row)
+            st.download_button("Скачать запись в JSON", export_json(row),
+                               f"fruit-{record_id}.json", "application/json", on_click="ignore")
     except (sqlite3.Error, OSError, ValueError, LookupError):
         LOG.exception("Ошибка чтения истории")
         st.error("Не удалось открыть историю. Проверьте доступ к базе данных.")
