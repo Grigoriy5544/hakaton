@@ -1,7 +1,7 @@
 import io
 
 import pytest
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 
 from fruit_cv import DetectorError
 from fruit_cv.cli import run_batch
@@ -21,6 +21,15 @@ def test_exif_rotation():
         assert decoded.mode == "RGB"
         assert not decoded.getexif().get(274)
         assert not data.closed
+
+
+def test_missing_optional_heif_decoder_is_a_decode_error(monkeypatch):
+    def patched_opener(*_args, **_kwargs):
+        raise ModuleNotFoundError("No module named 'pi_heif'", name="pi_heif")
+
+    monkeypatch.setattr(Image, "open", patched_opener)
+    with pytest.raises(UnidentifiedImageError):
+        load_image(io.BytesIO(b"bad"))
 
 
 def test_incomplete_config_is_rejected(tmp_path):
