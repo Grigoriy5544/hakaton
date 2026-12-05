@@ -1,0 +1,37 @@
+# Adapt the mixed-source checkpoint back to a larger share of diverse scenes.
+common:
+  optimizer: AdamW
+  lr0: 0.000075
+  lrf: 0.20
+  cos_lr: true
+  warmup_epochs: 1.0
+  warmup_bias_lr: 0.000075
+  seed: 42
+  workers: 2
+  cache: false
+  amp: false
+  mosaic: 0.0
+  mixup: 0.0
+  copy_paste: 0.0
+  scale: 0.20
+  translate: 0.045
+  degrees: 8.0
+  hsv_h: 0.012
+  hsv_s: 0.38
+  hsv_v: 0.28
+  fliplr: 0.5
+  flipud: 0.0
+  plots: false
+  save_period: 3
+mps:
+  imgsz: 736
+  batch: 8
+  epochs: 7
+  patience: 0
+  close_mosaic: 0
+cpu:
+  imgsz: 512
+  batch: 4
+  epochs: 7
+  patience: 0
+  close_mosaic: 0
