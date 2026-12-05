@@ -84,8 +84,6 @@ def build(archive_path, docs, base, extra_holdout, output, negative_quota):
     rng.shuffle(records)
     # Process positives first so a near-duplicate negative cannot displace one.
     records.sort(key=lambda row: not bool(SOURCE_LABELS.keys() & set(row["class_names_present"].split(";"))))
-    output.mkdir(parents=True, exist_ok=False)
-    manifest = inherit_training(base, output)
     images = output / "images/train"
     labels = output / "labels/train"
     added, rejected, captures = [], Counter(), Counter()
@@ -93,8 +91,12 @@ def build(archive_path, docs, base, extra_holdout, output, negative_quota):
     with ZipFile(archive_path) as archive:
         config, _ = verified_read(archive, f"{PREFIX}/data.yaml", checksums)
         names = yaml.safe_load(config)["names"]
+        if isinstance(names, dict):
+            names = [names[i] for i in range(len(names))]
         if len(names) != 16 or not SOURCE_LABELS.keys() <= set(names):
             raise ValueError(f"Unexpected DFV16 classes: {names}")
+        output.mkdir(parents=True, exist_ok=False)
+        manifest = inherit_training(base, output)
         for record in records:
             source_id = record["image_id"]
             original_label = f"{PREFIX}/train/labels/{source_id}.txt"
