@@ -26,6 +26,23 @@ def models(baseline, previous, variants):
     }
 
 
+def trial_profiles(checkpoint, dataset, coco, expected, folds, baseline):
+    for size, nms in ((640, baseline.nms_iou), (800, baseline.nms_iou), (640, .72), (800, .72)):
+        options = {**infer_options(baseline, size), "nms_iou": nms}
+        predictions, _ = collect(checkpoint, dataset, "val", coco, options)
+        for kind in ("shared", "cross_class", "per_class"):
+            held = {}
+            for fold in folds:
+                omitted = set(fold)
+                profile = calibrate(predictions, expected, [i for i in expected if i not in omitted], kind)
+                held.update(filter_frames({i: predictions[i] for i in fold}, profile))
+            yield {
+                "size": size, "kind": kind, "nms_iou": nms,
+                "profile": calibrate(predictions, expected, list(expected), kind),
+                "validation_score": count_score(held, expected, {"confidence": 0}, list(expected)),
+            }
+
+
 def freeze(dataset, previous, variants, output):
     output.mkdir(parents=True, exist_ok=False)
     baseline = read_config()
@@ -44,20 +61,7 @@ def freeze(dataset, previous, variants, output):
             predictions, _ = collect(checkpoint, dataset, "val", coco, infer_options(baseline, row["size"]))
             row["validation_score"] = count_score(predictions, expected, row["profile"], list(expected))
         else:
-            options = []
-            for size in (640, 800):
-                predictions, _ = collect(checkpoint, dataset, "val", coco, infer_options(baseline, size))
-                for kind in ("shared", "cross_class", "per_class"):
-                    held = {}
-                    for fold in folds:
-                        omitted = set(fold)
-                        profile = calibrate(predictions, expected, [i for i in expected if i not in omitted], kind)
-                        held.update(filter_frames({i: predictions[i] for i in fold}, profile))
-                    options.append({
-                        "size": size, "kind": kind,
-                        "profile": calibrate(predictions, expected, list(expected), kind),
-                        "validation_score": count_score(held, expected, {"confidence": 0}, list(expected)),
-                    })
+            options = list(trial_profiles(checkpoint, dataset, coco, expected, folds, baseline))
             row.update(max(options, key=lambda variant: variant["validation_score"]))
             row["validation_options"] = options
         print(name, row["size"], row["profile"], row["validation_score"], flush=True)
@@ -80,6 +84,7 @@ def audit(dataset, profiles, output):
             raise ValueError(f"{name} checksum does not match the frozen profile")
         profile = row["profile"]
         options = infer_options(baseline, row["size"])
+        options["nms_iou"] = row.get("nms_iou", options["nms_iou"])
         raw, timings = collect(load_checkpoint(weights), dataset, "test", coco, options)
         filtered = filter_frames(raw, profile)
         work = working_metrics(match(filtered, truth), truth, 0)
