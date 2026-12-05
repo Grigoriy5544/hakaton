@@ -15,7 +15,7 @@
 
 ## Запуск приложения с моделью
 
-Требуются Git, [uv](https://docs.astral.sh/uv/getting-started/installation/) и комплект `fruit-yolo11n-v1-handoff.zip`. Из нового клона подготовьте окружение:
+Для запуска профиля `fruit-yolo11s-dfv16-v2.1` нужны Git, [uv](https://docs.astral.sh/uv/getting-started/installation/) и [комплект v2.1](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). Подготовьте окружение:
 
 ```sh
 git clone --branch integration/v1 https://github.com/Grigoriy5544/hakaton.git
@@ -23,11 +23,14 @@ cd hakaton
 uv sync --locked
 ```
 
-Распакуйте комплект, создайте в корне клона папку `weights` и скопируйте в неё файл `model/fruit-yolo11n-v1.pt` из архива. Детектор проверяет SHA-256 при загрузке. Команда запуска:
+Сверьте ZIP с файлом `SHA256SUMS` из релиза, распакуйте в `data/fruit-yolo11s-v2.1/` и скопируйте оба файла из его папки `weights/` в папку `weights/` корня клона. Детектор проверяет SHA-256 обоих весов. Запуск из PowerShell:
 
-```sh
+```powershell
+$env:FRUIT_CV_CONFIG = "configs/detector-v2.yaml"
 uv run --locked streamlit run app.py
 ```
+
+Для Bash: `FRUIT_CV_CONFIG=configs/detector-v2.yaml uv run --locked streamlit run app.py`. При запуске без переменной используется профиль v1. [Контрольные суммы, команда CLI и ожидаемые детекции](docs/integration-v2.md).
 
 Откройте **http://127.0.0.1:8501**, загрузите JPEG или PNG и нажмите **«Запустить анализ»**. Для КБЖУ введите массу съедобной части по каждому виду. Сохраните анализ и откройте его в истории для выгрузки JSON.
 
