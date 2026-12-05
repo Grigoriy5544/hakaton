@@ -1,16 +1,33 @@
 # Подключение fruit-yolo11s-dfv16-v2.1
 
-Модельная ветка `codex/fruit-model-v2` совместима с `integration/v1`. Streamlit и CLI вызывают тот же `fruit_cv.detect`. Выберите профиль v2.1 через `FRUIT_CV_CONFIG` при запуске. Профиль без этой переменной задан в `configs/detector.yaml`.
+Профиль v2.1 входит в `main` и в проверенный тег `app-v2.1-rc1`. Streamlit и CLI вызывают `fruit_cv.detect`. Оба процесса выбирают v2.1 через `FRUIT_CV_CONFIG=configs/detector-v2.yaml`. Команды выполняются из корня клона. [Как получить код и запустить сайт](../README.md#запуск-приложения).
 
 ## Установка
 
-После объединения ветки с интеграцией скачайте [комплект v2.1](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). Для скачивания нужен доступ к приватному репозиторию.
+Скачайте архив и `SHA256SUMS` из [приватного релиза модели](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). Положите оба файла в `data/model-download/` внутри клона. Если установлен GitHub CLI, скачайте их командой ниже.
+
+```sh
+gh release download fruit-yolo11s-v2.1 --repo Grigoriy5544/hakaton --pattern fruit-yolo11s-v2.1-handoff.zip --pattern SHA256SUMS --dir data/model-download
+```
+
+В macOS или Linux проверьте архив и распакуйте комплект.
 
 ```bash
-gh release download fruit-yolo11s-v2.1 --repo Grigoriy5544/hakaton --pattern fruit-yolo11s-v2.1-handoff.zip
-unzip fruit-yolo11s-v2.1-handoff.zip -d data/fruit-yolo11s-v2.1
-mkdir -p weights
-cp data/fruit-yolo11s-v2.1/weights/*.pt weights/
+(cd data/model-download && shasum -a 256 -c SHA256SUMS && unzip fruit-yolo11s-v2.1-handoff.zip -d ../fruit-yolo11s-v2.1) &&
+  mkdir -p weights &&
+  cp data/fruit-yolo11s-v2.1/weights/*.pt weights/ &&
+  uv sync --locked
+```
+
+В Linux можно использовать `sha256sum -c SHA256SUMS`. В Windows воспользуйтесь PowerShell.
+
+```powershell
+$expected = (Get-Content data/model-download/SHA256SUMS -Raw).Trim() -split '\s+'
+$actual = (Get-FileHash data/model-download/fruit-yolo11s-v2.1-handoff.zip -Algorithm SHA256).Hash
+if ($actual -ne $expected[0]) { throw "SHA-256 архива не совпадает" }
+Expand-Archive data/model-download/fruit-yolo11s-v2.1-handoff.zip -DestinationPath data/fruit-yolo11s-v2.1
+New-Item -ItemType Directory -Force weights | Out-Null
+Copy-Item data/fruit-yolo11s-v2.1/weights/*.pt weights/
 uv sync --locked
 ```
 
@@ -23,20 +40,35 @@ uv sync --locked
 
 ## Контрольный прогон
 
-```bash
-FRUIT_CV_CONFIG=configs/detector-v2.yaml uv run --locked python -m fruit_cv.cli \
-  --input data/fruit-yolo11s-v2.1/check --output results/check-v2.1.json
-FRUIT_CV_CONFIG=configs/detector-v2.yaml uv run --locked streamlit run app.py
-```
-
-На `sample.jpg` и `exif.jpg` ожидаются два яблока и одна груша, на `banana-bunch.png` — три банана, на `empty.png` — четыре нуля. Во всех ответах ожидается версия `fruit-yolo11s-dfv16-v2.1`. Полный ответ CLI лежит в `expected_batch.json` комплекта. В приложении загрузите те же фото в обычном режиме распознавания. Размеры, классы, счётчики и рамки сверяйте с JSON CLI.
-
-Команда для конкурсного каталога использует тот же конфиг и те же веса после совместного выбора версии.
+В macOS и Linux выполните команды ниже. Флаг `--count 4` указывает на четыре файла из комплекта.
 
 ```bash
-FRUIT_CV_CONFIG=configs/detector-v2.yaml uv run --locked python -m fruit_cv.cli \
-  --input data/competition --output results/competition-v2.1.json
+export FRUIT_CV_CONFIG=configs/detector-v2.yaml
+uv run --locked python -m fruit_cv.cli --input data/fruit-yolo11s-v2.1/check --output results/check-v2.1.json
+uv run --locked python -m scripts.check_batch --input data/fruit-yolo11s-v2.1/check --output results/check-v2.1.json --count 4
 ```
+
+В PowerShell установите `$env:FRUIT_CV_CONFIG = "configs/detector-v2.yaml"` и выполните обе команды `uv run`.
+
+| Файл | Ожидаемые счётчики |
+|---|---|
+| `sample.jpg` | 2 яблока и 1 груша |
+| `exif.jpg` | 2 яблока и 1 груша |
+| `banana-bunch.png` | 3 банана |
+| `empty.png` | 0 по каждому виду |
+
+Все четыре записи должны иметь `status: "ok"` и `model_version: "fruit-yolo11s-dfv16-v2.1"`. Эталонный JSON лежит в `expected_batch.json` комплекта. На одной машине сравните все поля ответа сайта и CLI. С эталоном с другой платформы сначала сверяйте счётчики и классы. Небольшие расхождения координат и уверенности между системами измерены [в отчёте приёмки](app.md#приёмка-v21-на-windows-5-декабря-2026-года).
+
+## Конкурсный прогон
+
+Разместите 100 официальных JPEG/PNG в `data/competition/`. С установленным профилем v2.1 выполните обе команды.
+
+```sh
+uv run --locked python -m fruit_cv.cli --input data/competition --output results/competition-v2.1.json
+uv run --locked python -m scripts.check_batch --input data/competition --output results/competition-v2.1.json
+```
+
+Проверка сверяет комплектность, имена, статусы и версию модели. Перед передачей файла сверяйте формат с требованиями организаторов.
 
 ## Что проверяет исправление
 
