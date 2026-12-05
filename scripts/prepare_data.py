@@ -15,7 +15,7 @@ from scripts.openimages import DEFAULT_ROOT, SPLITS, load_json, write_json
 CLASS_INDEX = {label: index for index, label in enumerate(CLASSES)}
 
 
-def reviewed_rows(root, review_path):
+def reviewed_rows(root, review_path, allowed_splits=SPLITS):
     candidates = {row["id"]: row for row in load_json(root / "candidates.json")}
     chosen = set()
     hashes = set()
@@ -46,7 +46,7 @@ def reviewed_rows(root, review_path):
             if (box["label"] not in CLASS_INDEX or not all(math.isfinite(v) for v in box["xyxy"])
                     or not (0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1)):
                 raise ValueError(f"{image_id}: недопустимая рамка {box}")
-        if split not in SPLITS or groups.setdefault(scene, split) != split:
+        if split not in allowed_splits or groups.setdefault(scene, split) != split:
             raise ValueError(f"{image_id}: группа {scene} пересекает выборки")
         path = root / "photos" / f"{image_id}.jpg"
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -81,11 +81,11 @@ def validate_quotas(manifest):
 
 
 def build_dataset(root, output, manifest):
-    coco = {"images": [], "annotations": [], "categories": [
+    coco_sets = {split: {"images": [], "annotations": [], "categories": [
         {"id": index + 1, "name": label} for index, label in enumerate(CLASSES)
-    ]}
+    ]} for split in ("val", "test")}
     for row in manifest:
-        split = "val" if row["split"] == "validation" else "train"
+        split = "val" if row["split"] == "validation" else row["split"]
         images, labels = output / "images" / split, output / "labels" / split
         images.mkdir(parents=True, exist_ok=True)
         labels.mkdir(parents=True, exist_ok=True)
@@ -97,7 +97,8 @@ def build_dataset(root, output, manifest):
             values = ((x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0)
             lines.append(f"{CLASS_INDEX[box['label']]} " + " ".join(f"{v:.10f}" for v in values))
         (labels / f"{row['id']}.txt").write_text("".join(f"{line}\n" for line in lines), encoding="utf-8")
-        if split == "val":
+        if split in coco_sets:
+            coco = coco_sets[split]
             image_id = len(coco["images"]) + 1
             w, h = row["width"], row["height"]
             coco["images"].append({"id": image_id, "file_name": filename, "width": w, "height": h,
@@ -111,7 +112,9 @@ def build_dataset(root, output, manifest):
                     "bbox": [x0 * w, y0 * h, width, height], "area": width * height,
                 })
     write_json(output / "manifest.json", manifest)
-    write_json(output / "val-coco.json", coco)
+    for split, coco in coco_sets.items():
+        if coco["images"]:
+            write_json(output / f"{split}-coco.json", coco)
     (output / "data.yaml").write_text(
         yaml.safe_dump({"path": str(output.resolve()), "train": "images/train",
                         "val": "images/val", "names": list(CLASSES)}), encoding="utf-8",

@@ -1,4 +1,4 @@
-"""Shared YOLO11n inference and JSON serialization."""
+"""Shared fruit inference and JSON serialization."""
 from dataclasses import dataclass
 from functools import lru_cache
 from hashlib import file_digest
@@ -14,10 +14,19 @@ CLASSES = ("apple", "banana", "pear", "orange")
 CLASS_IDS = {label: index for index, label in enumerate(CLASSES, start=1)}
 COLLECTION_CONFIDENCE = 0.001
 CONFIG_PATH = Path(__file__).resolve().parents[1] / "configs" / "detector.yaml"
+CONFIG_ENV = "FRUIT_CV_CONFIG"
 
 
 class DetectorError(RuntimeError):
     """Weights, settings or inference failed."""
+
+
+@dataclass(frozen=True)
+class BananaRefinement:
+    weights: Path
+    weights_sha256: str
+    confidence: float
+    pear_iou: float
 
 
 @dataclass(frozen=True)
@@ -30,11 +39,20 @@ class DetectorConfig:
     nms_iou: float
     max_det: int
     device: str
+    class_confidence: dict[str, float] | None = None
+    cross_class_iou: float | None = None
+    banana_refinement: BananaRefinement | None = None
 
 
 def read_config(path: Path = CONFIG_PATH) -> DetectorConfig:
     try:
         values = yaml.safe_load(path.read_text(encoding="utf-8"))
+        refinement = values.get("banana_refinement") if isinstance(values, dict) else None
+        if refinement is not None:
+            values["banana_refinement"] = BananaRefinement(**{
+                **refinement,
+                "weights": (path.parent / refinement["weights"]).resolve(),
+            })
         config = DetectorConfig(**{
             **values,
             "weights": (path.parent / values["weights"]).resolve(),
@@ -45,6 +63,20 @@ def read_config(path: Path = CONFIG_PATH) -> DetectorConfig:
             raise ValueError("некорректные настройки инференса")
         if len(config.weights_sha256) != 64:
             raise ValueError("нужна контрольная сумма SHA-256 весов")
+        if config.class_confidence is not None and (
+            set(config.class_confidence) != set(CLASSES)
+            or any(not COLLECTION_CONFIDENCE <= score <= 1 for score in config.class_confidence.values())
+        ):
+            raise ValueError("нужны допустимые пороги уверенности для всех четырёх классов")
+        if config.cross_class_iou is not None and not 0 < config.cross_class_iou <= 1:
+            raise ValueError("cross_class_iou вне допустимого диапазона")
+        refinement = config.banana_refinement
+        if refinement is not None and (
+            len(refinement.weights_sha256) != 64
+            or not COLLECTION_CONFIDENCE <= refinement.confidence <= 1
+            or not 0 < refinement.pear_iou <= 1
+        ):
+            raise ValueError("некорректные настройки уточнения бананов")
         return config
     except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError) as error:
         raise DetectorError(f"Конфигурация детектора {path}: {error}") from error
@@ -91,8 +123,47 @@ def predict(model, image, *, imgsz, nms_iou, max_det, device):
     return sorted(detections, key=lambda d: (-d["confidence"], d["class_id"], d["bbox_xyxy"]))
 
 
-def build_result(image, candidates, confidence, model_version):
-    detections = [d for d in candidates if d["confidence"] >= confidence]
+def box_iou(a, b):
+    ax0, ay0, ax1, ay1 = a
+    bx0, by0, bx1, by1 = b
+    overlap = max(0, min(ax1, bx1) - max(ax0, bx0)) * max(0, min(ay1, by1) - max(ay0, by0))
+    union = (ax1-ax0)*(ay1-ay0) + (bx1-bx0)*(by1-by0) - overlap
+    return overlap / union if union else 0
+
+
+def keep_candidates(candidates, confidence, class_confidence=None, cross_class_iou=None):
+    """Apply the configured thresholds and remove near-identical cross-class boxes."""
+    filtered = [d for d in candidates if d["confidence"] >=
+                (class_confidence[d["label"]] if class_confidence is not None else confidence)]
+    if cross_class_iou is None:
+        return filtered
+    keep = []
+    for candidate in sorted(filtered, key=lambda d: -d["confidence"]):
+        if not any(other["label"] != candidate["label"] and
+                   box_iou(candidate["bbox_xyxy"], other["bbox_xyxy"]) >= cross_class_iou
+                   for other in keep):
+            keep.append(candidate)
+    return keep
+
+
+def refine_banana_bunch(detections, candidates, confidence, pear_iou):
+    """Resolve a pear/banana conflict when the specialist sees a bunch."""
+    bananas = [d for d in candidates if d["label"] == "banana" and d["confidence"] >= confidence]
+    if len(bananas) < 2:
+        return detections
+    conflicts = [d for d in detections if d["label"] == "pear" and
+                 any(box_iou(d["bbox_xyxy"], b["bbox_xyxy"]) >= pear_iou for b in bananas)]
+    if not conflicts:
+        return detections
+    kept = [d for d in detections if d not in conflicts and not (
+        d["label"] == "banana"
+        and any(box_iou(d["bbox_xyxy"], b["bbox_xyxy"]) >= 0.50 for b in bananas)
+    )]
+    return sorted(kept + bananas, key=lambda d: (-d["confidence"], d["class_id"], d["bbox_xyxy"]))
+
+
+def build_result(image, candidates, confidence, model_version, class_confidence=None, cross_class_iou=None):
+    detections = keep_candidates(candidates, confidence, class_confidence, cross_class_iou)
     counts = dict.fromkeys(CLASSES, 0)
     for detection in detections:
         counts[detection["label"]] += 1
@@ -102,17 +173,24 @@ def build_result(image, candidates, confidence, model_version):
     }
 
 
-@lru_cache(maxsize=1)
-def _load_detector():
-    config = read_config()
-    if not config.weights.is_file():
-        raise DetectorError(f"Файл весов отсутствует: {config.weights}")
-    if sha256(config.weights) != config.weights_sha256:
-        raise DetectorError(f"Контрольная сумма весов не совпала: {config.weights}")
-    model = load_checkpoint(config.weights)
+def _verified_checkpoint(weights: Path, expected_sha256: str):
+    if not weights.is_file():
+        raise DetectorError(f"Файл весов отсутствует: {weights}")
+    if sha256(weights) != expected_sha256:
+        raise DetectorError(f"Контрольная сумма весов не совпала: {weights}")
+    model = load_checkpoint(weights)
     if tuple(model.names.values()) != CLASSES:
         raise DetectorError(f"Классы весов не совпали с контрактом: {model.names}")
-    return model, config
+    return model
+
+
+@lru_cache(maxsize=1)
+def _load_detector(config_path: Path):
+    config = read_config(config_path)
+    model = _verified_checkpoint(config.weights, config.weights_sha256)
+    refinement = config.banana_refinement
+    specialist = _verified_checkpoint(refinement.weights, refinement.weights_sha256) if refinement else None
+    return model, config, specialist
 
 
 _INFERENCE_LOCK = Lock()
@@ -124,13 +202,21 @@ def detect(image: Image.Image) -> dict:
         raise ValueError("Детектор ожидает изображение RGB после поворота по EXIF")
     with _INFERENCE_LOCK:
         try:
-            model, config = _load_detector()
-            candidates = predict(
-                model, image, imgsz=config.imgsz, nms_iou=config.nms_iou,
-                max_det=config.max_det, device=config.device,
+            config_path = Path(os.environ.get(CONFIG_ENV) or CONFIG_PATH).resolve()
+            model, config, specialist = _load_detector(config_path)
+            options = {"imgsz": config.imgsz, "nms_iou": config.nms_iou,
+                       "max_det": config.max_det, "device": config.device}
+            detections = keep_candidates(
+                predict(model, image, **options), config.confidence,
+                config.class_confidence, config.cross_class_iou,
             )
+            refinement = config.banana_refinement
+            if refinement and any(row["label"] == "pear" for row in detections):
+                detections = refine_banana_bunch(
+                    detections, predict(specialist, image, **options), refinement.confidence, refinement.pear_iou,
+                )
         except DetectorError:
             raise
         except Exception as error:
             raise DetectorError(f"Ошибка запуска модели: {error}") from error
-    return build_result(image, candidates, config.confidence, config.model_version)
+    return build_result(image, detections, 0, config.model_version)
