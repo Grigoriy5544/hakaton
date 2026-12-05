@@ -1,0 +1,13 @@
+weights: ../weights/fruit-yolo11s-dfv16-v2.pt
+weights_sha256: "7a08b13694a055eec8f75c25ee83a2a0b4c54bd3e3b8ce93cbf06771fbddac89"
+model_version: fruit-yolo11s-dfv16-v2.1
+imgsz: 640
+confidence: 0.48
+nms_iou: 0.60
+max_det: 100
+device: cpu
+banana_refinement:
+  weights: ../weights/fruit-yolo11s-openimages-v2.pt
+  weights_sha256: "eba1511a12423f9b6ef835117326f36b5a30455845a1dd9da7efde7e6d6ac54b"
+  confidence: 0.34
+  pear_iou: 0.55
