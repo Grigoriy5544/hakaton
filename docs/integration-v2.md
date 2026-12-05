@@ -76,4 +76,4 @@ uv run --locked python -m scripts.check_batch --input data/competition --output 
 
 На контрольной связке предыдущий кандидат возвращал одну грушу. v2.1 возвращает три отдельные рамки бананов. На 239 отложенных фото из четырёх наборов исправление сохранило прежние детекции и счётчики. На внутренней валидации улучшило один кадр, с 65 до 66 точных кадров из 98. Рамки и счётчики из этих наборов описаны в отчёте релиза.
 
-Модель обучена на публичных фото [Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html) и [DFV16](https://doi.org/10.5281/zenodo.22783222). Индивидуальные источники и авторы лежат в `dataset-provenance.zip` внутри комплекта. [Отчёт основного эксперимента](experiment-11s-expansion.md).
+Модель обучена на публичных фото [Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html) и [DFV16](https://doi.org/10.5281/zenodo.22783222). По каждому кадру доступны автор, лицензия и исходная публикация. Полные исходные записи лежат в `dataset-provenance.zip` внутри комплекта. [Реестр фотографий](photo-sources.md) · [Отчёт основного эксперимента](experiment-11s-expansion.md).

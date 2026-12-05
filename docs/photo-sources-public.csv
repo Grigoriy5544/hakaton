@@ -1,0 +1,842 @@
+image_id,manifest,split,photo_source_url,photo_author,photo_license_url,original_archive_path,annotation_source
+001837ea6af349a1,train,train,https://www.flickr.com/photos/kushaldas/1345297089,Kushal Das,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+003d3be546fe8fc2,train,train,https://www.flickr.com/photos/brian-fitzgerald/4018680629,Brian Fitzgerald,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+00421be498d8a392,train,train,https://www.flickr.com/photos/eekim/8300070605,Eugene Kim,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0055f7e5bac0c8e1,train,train,https://www.flickr.com/photos/69214385@N04/8510621710,Don McCullough,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+00568c421d1592fa,train,train,https://www.flickr.com/photos/justusbluemer/6044979567,Justus Blümer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+00730e60ab276b06,train,validation,https://www.flickr.com/photos/donhomer/10005363385,Michael Bentley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+00843be967aab6eb,train,train,https://www.flickr.com/photos/eelcoc/542773708,Eelco Cramer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+008c0116989c3edd,train,train,https://www.flickr.com/photos/iawsome/3473538147,Andrew Ell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+009ee2c0953bf956,train,train,https://www.flickr.com/photos/otravezmehicemujer/4797051700,Zorka Ostojic Espinoza,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+00ac03de349a3c5b,train,train,https://www.flickr.com/photos/ijammin/12644808073/,BenGrantham,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0107025286e95b92,train,train,https://www.flickr.com/photos/stephanski/5532394409,Stephan Hochhaus,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0148ed083755215c,train,validation,https://www.flickr.com/photos/khawkins04/6253346383,Ken Hawkins,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+015a55b299219e8f,train,train,https://www.flickr.com/photos/ladydragonflyherworld/4167488463,LadyDragonflyCC - &gt;;&lt;,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+015a941cab5020e1,train,train,https://www.flickr.com/photos/calliope/3204201774,liz west,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0186398c50c2f414,train,train,https://www.flickr.com/photos/forest-and-kim/17043341910,Forest Starr and Kim Starr,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0187c2617fd79971,train,validation,https://www.flickr.com/photos/husseinabdallah/4978140501,abdallahh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+018ff9aac34f6a8b,train,train,https://www.flickr.com/photos/dinnerseries/8071516826,Didriks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01968ea73417ec3b,train,validation,https://www.flickr.com/photos/protocol7/8292322964,Niklas Gustavsson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01a1785f068dc09d,train,train,https://www.flickr.com/photos/stevendepolo/6546676667,Steven Depolo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01a4d6a17c8bfac2,train,train,https://www.flickr.com/photos/moyermk/5711389464,moyerphotos,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01a5f4c8693e3b8e,train,train,https://www.flickr.com/photos/dinnerseries/18463953291,Didriks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01ac2a42f2a22ee7,train,train,https://www.flickr.com/photos/khargrav/3949899810,katie hargrave,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01d567b45a25e202,train,validation,https://www.flickr.com/photos/renaissancechambara/5260976288,Ged Carroll,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01dc20bc2bdacdef,train,train,https://www.flickr.com/photos/celesteh/2366412067,Charles Hutchins,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01e111529bf54d2f,train,train,https://www.flickr.com/photos/allandonque/4978674097,Allan Donque,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+020e1a1682c1ec5f,train,train,https://www.flickr.com/photos/rittysdigiez/2292357571,Kathy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+021d8c94fb2d2afe,train,train,https://www.flickr.com/photos/luigi_and_linda/5237422297,Luigi Guarino,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+025f1a6538c24716,train,train,https://www.flickr.com/photos/izzymunchted/2883905662/,Collin Knopp-Schwyn,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+025fd6c2a7343775,train,train,https://www.flickr.com/photos/mononukleoza/4331002900,Kamil Antosiewicz Monika Powalisz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+03752d7653d0c6f2,train,train,https://www.flickr.com/photos/misterwilson/139875217,Mr Wilson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+03b294f390127251,train,train,https://www.flickr.com/photos/mandarina94/6389946955,Iryna Yeroshko,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+03eaad3d1db3f984,train,train,https://www.flickr.com/photos/lara-lima/15853844046,Lara Lima,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+04058060fde8ca26,train,train,https://www.flickr.com/photos/turatti/19335981482,jaci  XIII,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+042584d869ee627c,train,train,https://www.flickr.com/photos/terwilliger911/1478177813,Jessie Pearl,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0439b8c68b74d3b9,train,train,https://www.flickr.com/photos/xikita/494597551,xikita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+05b7e45f65e2b47c,train,train,https://www.flickr.com/photos/77423179@N02/18798952020,Melissa Hillier,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+05c74f0876eebba5,train,train,https://www.flickr.com/photos/ptc24/15053303236,Peter Corbett,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+05ed0804f515878c,train,train,https://www.flickr.com/photos/gypsydancer12/2583864269/,Lindsay,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+06194a8daf3e5a7d,train,train,https://www.flickr.com/photos/otherjoel/6358607827,Joel Dueck,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+064488ad0730e061,train,train,https://www.flickr.com/photos/chefranden/2095952395,Randen Pederson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+06510b7db01b5473,train,train,https://www.flickr.com/photos/codyr/522649247,Cody,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07424fe252d5b31e,train,train,https://www.flickr.com/photos/zeevveez/367911704,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+078821d86db99fc9,train,validation,https://www.flickr.com/photos/matleenalaakso/8154112499,Matleena Laakso,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0794f8d6c6f134af,train,validation,https://www.flickr.com/photos/61800045@N02/12396285365,bertholf,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07afa437e2aa458b,train,train,https://www.flickr.com/photos/seanhobson/4557856910,sean hobson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07e94978077ce3d8,train,train,https://www.flickr.com/photos/veganfeast/4114492160,Vegan Feast Catering,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07ef25ae8d5800b7,train,validation,https://www.flickr.com/photos/kitkaphotogirl/7304867818,Christine Majul,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07fb5124cb5d0296,train,train,https://www.flickr.com/photos/waltstoneburner/7777616186,Walt Stoneburner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+08311a7e5f9eed83,train,train,https://www.flickr.com/photos/kapowe/4796996950,Kathryn Powell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0866c5c241994426,train,validation,https://www.flickr.com/photos/michaelcrane123/14352647829,ukahbob777,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+08ac5b032ce994f0,train,train,https://www.flickr.com/photos/mckaysavage/10943327295,McKay Savage,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+08b777b38502c504,train,train,https://www.flickr.com/photos/qubodup/14590533802,Iwan Gabovitch,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+08dd20abfc77befa,train,validation,https://www.flickr.com/photos/carbonmade/5590099926,Carbonmade Flickr,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0946c0abf211773d,train,train,https://www.flickr.com/photos/dollen/8408826830/,dollen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+096979da60410390,train,train,https://www.flickr.com/photos/thespeakernews/16488399202,Day Donaldson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+09d82bb286960716,train,test,https://www.flickr.com/photos/adactio/3466207235,Jeremy Keith,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+09ed54b36eaa5316,train,train,https://www.flickr.com/photos/khargrav/4986407621,katie hargrave,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0a48cf13846d0276,train,train,https://www.flickr.com/photos/turatti/15778547313,jaci  XIII,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0a8a276ebeace90d,train,train,https://www.flickr.com/photos/j_regan/15169551385,regan76,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0aa825c0dc7d87c2,train,train,https://www.flickr.com/photos/applesnpearsau/12600564623,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0b4745654978239e,train,train,https://www.flickr.com/photos/bizmac/14712610901,bizmac,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0b8171f866ca02b2,train,train,https://www.flickr.com/photos/zeevveez/8519676659,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0c21a756fd00c74c,train,train,https://www.flickr.com/photos/boston_public_library/4772609040,Boston Public Library,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0c556e0b0e8708bb,train,train,https://www.flickr.com/photos/clairity/4319927753/,Sharon Mollerus,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0db86c921ff89047,train,train,https://www.flickr.com/photos/21462523@N07/2996476538,Malcolm Jackson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0deb94399a94468a,train,train,https://www.flickr.com/photos/_rmt_/4019881522,Ritesh Man Tamrakar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0e36b3765ca64852,train,train,https://www.flickr.com/photos/lotuspilgrim/8745923891/,Janey,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0e3fec4d7f7db338,train,train,https://www.flickr.com/photos/yortw/5780440162,Yortw,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0e52146cf9726fb3,train,train,https://www.flickr.com/photos/maurina/8633743233,Maurina Rara,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0ecca8f28f215b0b,train,train,https://www.flickr.com/photos/oakleyoriginals/20472717229,OakleyOriginals,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0ee692ad49750e63,train,train,https://www.flickr.com/photos/jason_weemin/278953522,Jason D&#x27; Great,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0f0c7e3c78613982,train,train,https://www.flickr.com/photos/cynthiacranesart/21464429388,Cynthia Crane,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0f482aa449af126a,train,train,https://www.flickr.com/photos/rainsong/5807772684,Ali from Riyadh : ),https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0fa7d472c0ebdcf9,train,train,https://www.flickr.com/photos/seanfreese/7498624112,Sean Freese,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0fb342b1e5f088c2,train,train,https://www.flickr.com/photos/nsalt/454102994,Nick Saltmarsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0fd32f2a9f1c5748,train,train,https://www.flickr.com/photos/12567713@N00/26035116,born1945,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+100353af50716614,train,train,https://www.flickr.com/photos/45579842@N07/4187620130,C.E.I.P. Sambori,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+100940397939f11e,train,train,https://www.flickr.com/photos/wicker-furniture/8654786106,Wicker Paradise,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10396e60709ba10a,train,train,https://www.flickr.com/photos/daruyanagi/6045202868,Hidetoshi Yanagi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+103ca136b9f488fe,train,train,https://www.flickr.com/photos/zyllan/4650095488,Zyllan Fotografía,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+105433f9d808d18e,train,validation,https://www.flickr.com/photos/pancakeplan/5880502739,nachans,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10628bb9eeafafbb,train,test,https://www.flickr.com/photos/crobj/3074550049,Clyde Robinson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+107f1cadc2adc929,train,train,https://www.flickr.com/photos/rdvortex/3291575176,Timo Kuusela,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10bcc2ecfd75244a,train,train,https://www.flickr.com/photos/robbertholf/15241805765,Rob Bertholf,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10c2f1a1112c2b73,train,train,https://www.flickr.com/photos/nikboi/8067311901,Nik,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10fa74dd9e3d3850,train,train,https://www.flickr.com/photos/crystalflickr/42457278,Crystal,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1120be57e1a3c2bb,train,train,https://www.flickr.com/photos/21181810@N00/2878067371/,shutdownrunner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+113013082362759b,train,train,https://www.flickr.com/photos/zeevveez/8448412140,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1179d4fb644ad017,train,validation,https://www.flickr.com/photos/31064702@N05/5406902829,Dawn Huczek,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1199fe4dda29920c,train,train,https://www.flickr.com/photos/alegriphotos/5990899323,Alex,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+121aebc230dd96dd,train,train,https://www.flickr.com/photos/khargrav/3046818536,katie hargrave,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+122f5b6a496967ac,train,train,https://www.flickr.com/photos/packedlunch/2927139301,Maria,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+12bde85dd15685a6,train,train,https://www.flickr.com/photos/wordridden/2679109761,Jessica Spengler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+12c8db5a26de402e,train,test,https://www.flickr.com/photos/kurdistan4all/1444379928,jan  Sefti,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+12d334ca0ef34967,train,train,https://www.flickr.com/photos/51788543@N00/110619784,ahmed mando,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+133388142f593441,train,train,https://www.flickr.com/photos/ysgellery/3105271656,Y0$HlMl,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+13660879bbb1df56,train,train,https://www.flickr.com/photos/78528924@N00/11681045713,Penny Dugmore,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+137086dd395a56e4,train,validation,https://www.flickr.com/photos/otacke/10960387164,Oliver Tacke,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+13a57fd8cee6d764,train,train,https://www.flickr.com/photos/40385177@N07/20321465941,nociveglia,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+13d24d549cc03d22,train,train,https://www.flickr.com/photos/29638108@N06/7714246618,Jennifer C.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+13ddcea13cee7dc2,train,train,https://www.flickr.com/photos/yto/8312712944,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+14140d1b2f37a7fe,train,test,https://www.flickr.com/photos/brianlauer/16406496976,Brian Lauer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1431c59b2888f8cb,train,train,https://www.flickr.com/photos/29487672@N07/14760573314,swong95765,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+15fc417dc0e73e6a,train,validation,https://www.flickr.com/photos/billward/3315280404,Bill Ward,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+16321dae4a13d726,train,train,https://www.flickr.com/photos/jlcernadas/4436073272,Jose Luis Cernadas Iglesias,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+164f5889cf6266fe,train,train,https://www.flickr.com/photos/ansik/542887288,Anssi Koskinen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1670dbdb4d931d1d,train,validation,https://www.flickr.com/photos/cogdog/7591475194,Alan Levine,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+16717a8e7f1bcb7e,train,train,https://www.flickr.com/photos/dinnerseries/15112981643,Didriks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1681c165724a73f1,train,train,https://www.flickr.com/photos/yto/8043099577,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+16a152e1602976cb,train,train,https://www.flickr.com/photos/23950335@N07/6052727666,W_Minshull,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+172af3a23eb89e5e,train,train,https://www.flickr.com/photos/61508583@N02/15483107898,Butz.2013,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+18191e5568cc5941,train,train,https://www.flickr.com/photos/veganfeast/4466938125,Vegan Feast Catering,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1843a54af7b109e3,train,test,https://www.flickr.com/photos/alishav/3461410603,Alisha Vargas,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+184ca7b7505d0412,train,train,https://www.flickr.com/photos/ammichaels/9982634405/,cheeseslave,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+189161d9cb3de9a8,train,train,https://www.flickr.com/photos/28096801@N05/3256374336,DieselDemon,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+18fc36c724fd6f70,train,train,https://www.flickr.com/photos/qubodup/8050421693,Iwan Gabovitch,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+19064525e32b4c46,train,train,https://www.flickr.com/photos/dinnerseries/6379052047,Didriks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+199cbc8eeb162050,train,train,https://www.flickr.com/photos/rhian/14988089154,Rhian,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1a25b4364f0b5950,train,train,https://www.flickr.com/photos/katefisher/9601547571,Kate Fisher,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1a2d2ac11273a9b7,train,train,https://www.flickr.com/photos/sonnnateteria/13690892773,teteria sonnna,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1a45e9a4e834edf4,train,test,https://www.flickr.com/photos/v1ctor/16710933787,Victor,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1a95b6d21999688d,train,train,https://www.flickr.com/photos/jeepersmedia/19257105586,Mike Mozart,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1ab26753f4930579,train,train,https://www.flickr.com/photos/jragon/271551860,Jon Bell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1af39790f0957012,train,test,https://www.flickr.com/photos/freetheimage/13106227873,Mark Freeth,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1aff4947aac54744,train,train,https://www.flickr.com/photos/gisuser/7857582980,"'@gletham GIS, Social, Mobile Tech Images",https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1b3819fa5e16c9cd,train,train,https://www.flickr.com/photos/calliope/3204680817,liz west,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1b42388ecdf6e9fa,train,train,https://www.flickr.com/photos/applesnpearsau/15833874913,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1b962c5593ce3ca7,train,validation,https://www.flickr.com/photos/orangeacid/212833511,Dan Foy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1b97cc552e800422,train,validation,https://www.flickr.com/photos/jking89/4572668505,Joe King,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1bf66c419f9801ab,train,train,https://www.flickr.com/photos/120921053@N05/13794950613,John Collins,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1c5275de6c3a0a7e,train,train,https://www.flickr.com/photos/grahamwoodruff/3174801170,Graham Woodruff,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1c6d454460d1f469,train,train,https://www.flickr.com/photos/quantumdriver/2843347777,drtel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1cd60789b7fc0ae5,train,train,https://www.flickr.com/photos/_rmt_/4019217009,Ritesh Man Tamrakar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1d1010ceb5b137a3,train,validation,https://www.flickr.com/photos/keepon/15288615,keepon i,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1d8f4471aeef2c37,train,train,https://www.flickr.com/photos/forest-and-kim/15268298797,Forest Starr and Kim Starr,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1dbabac94ef7310e,train,train,https://www.flickr.com/photos/paul_everett82/477362497,Paul J Everett,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1e6ec773c3c877a0,train,train,https://www.flickr.com/photos/deboni/2769156387,José Eduardo Deboni,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1efec20a60a6c46d,train,train,https://www.flickr.com/photos/cefeida/5768337543,Magic Madzik,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1f18f7093bba01cd,train,test,https://www.flickr.com/photos/taymazvalley/8427920523,Taymaz Valley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1f3724452eb0e14f,train,train,https://www.flickr.com/photos/slrjester/185333769,SLR Jester,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1f6d988050400952,train,train,https://www.flickr.com/photos/adrianbartel/6705613565,adrianbartel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1f84de9d05a8e74b,train,train,https://www.flickr.com/photos/joyosity/3323747766,Joy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1fa4ba4b9e471e1d,train,train,https://www.flickr.com/photos/28974995@N04/5187038544,Glen Wright,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1fc33b6d81a9ea87,train,train,https://www.flickr.com/photos/preetamrai/4242801,Yosomono,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+203162e622e1d4ae,train,train,https://www.flickr.com/photos/yto/7527138138,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+203ea52a6fa27728,train,validation,https://www.flickr.com/photos/katerha/11823675495,Kate Ter Haar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+20a64ba7aef12326,train,train,https://www.flickr.com/photos/yto/4631467305,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+214d270da56de56e,train,train,https://www.flickr.com/photos/richardnorth/7037223537,Richard North,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+215bd51594625620,train,train,https://www.flickr.com/photos/bnazario/3876092405,Beth Nazario,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+21a504c352d4dab1,train,train,https://www.flickr.com/photos/epac_island/2477465829,daren,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+225a3b87883f9359,train,train,https://www.flickr.com/photos/skenmy/484184751,Paul Williams,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+226e5cfb19644255,train,train,https://www.flickr.com/photos/35288915@N05/3830889778,bohlsmargaret,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2272418310f22e10,train,train,https://www.flickr.com/photos/dogbomb/2265574026,Simon Brass,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+229d97973c6de776,train,train,https://www.flickr.com/photos/tamakisono/16249828276/,Tamaki Sono,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+22be77f706b5f9f6,train,train,https://www.flickr.com/photos/turinboy/6246451965,Turinboy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+22ee4d66dccdf1a2,train,train,https://www.flickr.com/photos/30cent_banana/203888614,30cent_banana,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+22efd13f244984ba,train,train,https://www.flickr.com/photos/nikboi/8067252951,Nik,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+231b51a02ec06304,train,train,https://www.flickr.com/photos/rafaelkousz/9965506326,Rafael Kousz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2333446019d25b92,train,train,https://www.flickr.com/photos/dchantastic/7918768652,dchantastic,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+234dab3d6f621973,train,train,https://www.flickr.com/photos/amaiman/3297891314,Andrew Maiman,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+242027324ba41170,train,train,https://www.flickr.com/photos/vasenka/8173176327,VasenkaPhotography,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+247f735861b003f8,train,train,https://www.flickr.com/photos/mullica/5820527373,Bob,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+24bd6abd774bc5f6,train,train,https://www.flickr.com/photos/turinboy/6246451241,Turinboy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+255743fe86a67c24,train,train,https://www.flickr.com/photos/melissakis/6153930656,Helen  Melissakis,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+263d0058672a32f9,train,train,https://www.flickr.com/photos/jlastras/4065366177,Javier Lastras,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+269479f138632596,train,train,https://www.flickr.com/photos/crpms/4251724358,crpms,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2699aeff9eb68538,train,validation,https://www.flickr.com/photos/mauroguanandi/4201748978,mauroguanandi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+26cfa17ea6d0cbb4,train,train,https://www.flickr.com/photos/feesta/2246252855,Jeff Easter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+26e3c586f4cb8653,train,test,https://www.flickr.com/photos/elwillo/4527318673,Keith Williamson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+273e7a2982607b95,train,train,https://www.flickr.com/photos/dccentralkitchen/4987278426,DC Central Kitchen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+275f429194a6683a,train,validation,https://www.flickr.com/photos/chpaquette/2195708014/,Christopher Paquette,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+276782ff98454ecd,train,train,https://www.flickr.com/photos/applesnpearsau/16266532470,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+28062617fde114db,train,train,https://www.flickr.com/photos/veganfeast/4087387395,Vegan Feast Catering,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+280b8d6eed10c375,train,train,https://www.flickr.com/photos/zeevveez/7421075208,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+284c4abab77f7f16,train,train,https://www.flickr.com/photos/bibliodyssey/14554361609,Paul K,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+28635c1b48719e52,train,validation,https://www.flickr.com/photos/taro3/8760042920,Taro Urata,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+29130d86257a6be5,train,train,https://www.flickr.com/photos/59589077@N02/5484709188,chelsey.baldock,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+29200745dfac58e2,train,train,https://www.flickr.com/photos/qwrrty/2837884097,Tim Pierce,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2afdf57d0f4c402a,train,train,https://www.flickr.com/photos/dottieday/4103963512,Dottie Day,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2c86029aa8402f2b,train,train,https://www.flickr.com/photos/gonmi/8311015757,Nacho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2d3bf81d68393650,train,validation,https://www.flickr.com/photos/eskeephoto/19840390272,eskeephoto,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2d94b03320bd468e,train,train,https://www.flickr.com/photos/bobbivie/19190496289,bobbi vie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2e223d838b4c7049,train,train,https://www.flickr.com/photos/rusty_clark/5771992379,Rusty Clark - On the Air M-F 8am-noon,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2e838437a5d17d8e,train,test,https://www.flickr.com/photos/kimberlykv/5855367595,Kimberly Vardeman,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2f0456842c786ff5,train,test,https://www.flickr.com/photos/yourcastlesdecor/12132983756,Jean L.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2f0bee0f7e3d3b35,train,train,https://www.flickr.com/photos/124749223@N04/16609132663,Kevin Duong,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2f1c2110df3bfafe,train,test,https://www.flickr.com/photos/jackson3/3860359915,Steven Jackson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2f79f33e5445bb65,train,test,https://www.flickr.com/photos/is_kyoto_jp/19429106852,Ippei Suzuki,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2fdf75881f68dd04,train,test,https://www.flickr.com/photos/tomsaint/3171749726,Rennett Stowe,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2fe4f21e409f0a56,train,validation,https://www.flickr.com/photos/hermanfr/5375520288,Herman Frantzen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3080125d913498cd,train,train,https://www.flickr.com/photos/celesteh/6302462257,Charles Hutchins,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+30936b26c683f1aa,train,train,https://www.flickr.com/photos/saucysalad/6276442815,Rebecca Wilson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+310b0ce547f0e02f,train,train,https://www.flickr.com/photos/richardnorth/7037301559,Richard North,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+31bc6b4798e5fbd2,train,train,https://www.flickr.com/photos/ephotion/171928602,digicla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+31c26a5d8dd84813,train,train,https://www.flickr.com/photos/repolco/15004524431,Irina,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+31ca480df8cb589c,train,train,https://www.flickr.com/photos/marcoarment/2058579486,Marco Arment,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+320d7a2f74c9cf91,train,train,https://www.flickr.com/photos/pat00139/6733905985,Pat Pilon,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+32461ed3188c560f,train,train,https://www.flickr.com/photos/applesnpearsau/16898576302,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3255696b75f9aa5e,train,train,https://www.flickr.com/photos/44282411@N04/8168607906,LearningLark,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+326f30a4d7380f96,train,train,https://www.flickr.com/photos/oatsy40/14232810253,oatsy40,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+334d640c8ef2b085,train,train,https://www.flickr.com/photos/9417211@N06/7020078727,ylmworkshop,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+33501c962c81bc84,train,train,https://www.flickr.com/photos/tahini/18668583453,Mr Thinktank,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+33a1e59ebfd17a67,train,train,https://www.flickr.com/photos/bnimble/891936845,Argyleist,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+33b29092037fcdad,train,train,https://www.flickr.com/photos/santaolalla/19951374904,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+33ce1b6404d4a370,train,train,https://www.flickr.com/photos/133064226@N02/18489178356,someone else,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+343f92a2a2ed25b4,train,test,https://www.flickr.com/photos/plong/5723401279,Paul Long,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+34a0b586f1c40f7a,train,train,https://www.flickr.com/photos/boasorteecareca/349387851,Florencia&amp;Pe,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+34a8b0d347d198e2,train,train,https://www.flickr.com/photos/zeevveez/14916106039,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+34f30d33a1cf6b41,train,train,https://www.flickr.com/photos/jakerome/4744493697,jakerome,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+354cdc6d0fed5cc0,train,validation,https://www.flickr.com/photos/25685086@N03/14670564241/,twilightzero,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+35765a6ec72af8ea,train,train,https://www.flickr.com/photos/hagleitn/4211586969,Gunther Hagleitner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+358f229aa8895684,train,train,https://www.flickr.com/photos/eperales/33751967,eperales,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+365f4f1d9775293b,train,validation,https://www.flickr.com/photos/mdagdept/9342248091,MdAgDept,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+368b586beec4c1a4,train,test,https://www.flickr.com/photos/carolynwill/1518169073,Carolyn Williams,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+36f70fa25ed30ab7,train,train,https://www.flickr.com/photos/buzzymelibee/8469901396,Melissa,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+370aa2f18f746e10,train,train,https://www.flickr.com/photos/squirmy21/8316592564/,SquirmyBeluga,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+37b6b5b58e9e3ce4,train,train,https://www.flickr.com/photos/_rmt_/4019501619,Ritesh Man Tamrakar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+37d9868d8138ca46,train,train,https://www.flickr.com/photos/masuidrive/14813297181,Yuichiro MASUI,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+38460cbc3276f003,train,train,https://www.flickr.com/photos/rodrigoleza/11162044195,rodrigo leza,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+384d4946aa716e27,train,train,https://www.flickr.com/photos/arndog/6172806846,Arnold Gatilao,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+38ad44fc3223245e,train,test,https://www.flickr.com/photos/emmett_ns_tullos/5845976881,Emmett Tullos,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+38fdcca9be378d95,train,test,https://www.flickr.com/photos/rueful/5906546599,Kiran Foster,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3908a17d509bf36c,train,train,https://www.flickr.com/photos/74444001@N00/11592695685,Samantha Forsberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+399b247e8092b0d9,train,validation,https://www.flickr.com/photos/pocmo/96904035,pocmo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3a95fe273f81068e,train,train,https://www.flickr.com/photos/santaolalla/5355519206,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3ae432176001fcca,train,test,https://www.flickr.com/photos/cbransto/3857287361,cbransto,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3b3097b2aac9881b,train,train,https://www.flickr.com/photos/alliumherbal/5872368570,Herbolario Allium: www.alliumherbal.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3b629a59c16e56df,train,train,https://www.flickr.com/photos/sidelong/9504036363,DaveBleasdale,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3c32f587f2c8cfae,train,test,https://www.flickr.com/photos/-elleinad-/5630585034,Danielle Buma,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3c46fad80cc0e9ec,train,train,https://www.flickr.com/photos/8250661@N08/1151382675,phileole,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3c4be93603424780,train,train,https://www.flickr.com/photos/thrivingveg/9711315621,Scott Veg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3cad68b1e81f2629,train,validation,https://www.flickr.com/photos/katerha/5181043355,Kate Ter Haar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3cb4432c197b0e23,train,train,https://www.flickr.com/photos/134876953@N03/21166359255,Joanna Alderson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3cbe7ca2232d2aed,train,train,https://www.flickr.com/photos/ullkika/480178949,AnnaKika,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3cde16f29fad8b85,train,validation,https://www.flickr.com/photos/kitkaphotogirl/7304769852,Christine Majul,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3d37cb07b9e9b4b4,train,train,https://www.flickr.com/photos/scotnelson/14193659825,Scot Nelson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3dbf63b3a8eff311,train,validation,https://www.flickr.com/photos/tatchie/8386785152,David in Lisburn,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3e810338e95a9cee,train,validation,https://www.flickr.com/photos/zillay/6633779563,Black Zero,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3e8aeef2c948329c,train,train,https://www.flickr.com/photos/jamesrbowe/8339749340,James Bowe,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3eb03a6dae287708,train,train,https://www.flickr.com/photos/jonas_lowgren/5125746168,Jonas Löwgren,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3f1f25754abd7e6b,train,train,https://www.flickr.com/photos/benaston/3094759555,Ben Aston,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3f4b218d9299aee2,train,train,https://www.flickr.com/photos/jlcernadas/8744425640,Jose Luis Cernadas Iglesias,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3fdd159e148cd2f1,train,train,https://www.flickr.com/photos/scotnelson/14980394432,Scot Nelson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+400b8e6960a67be0,train,test,https://www.flickr.com/photos/juxdotcom/5625875561,Jux,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+401270ace5289874,train,train,https://www.flickr.com/photos/bastus917/15076545350,영철 이,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+402180a532708d04,train,train,https://www.flickr.com/photos/morgy/8294239872,Claudia Borralho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+410b2241bca4dec7,train,train,https://www.flickr.com/photos/75231152@N00/8241050045,kae71463,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4182dec4a7ccebc0,train,train,https://flickr.com/23365488@N02/21873889310,Ruth Johnston,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+41e2356b97f775c4,train,validation,https://www.flickr.com/photos/45639276@N05/16689620466,Truth 4 all,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+41f1ed76f3eed154,train,train,https://www.flickr.com/photos/camera_is_a_mirror_with_memory/9126653341,Camera Eye Photography,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+42169d911888fddd,train,train,https://www.flickr.com/photos/nikijulian/4526129657,Nikki Gomez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+42314c287b79187a,train,train,https://www.flickr.com/photos/so_cool13/3002313950/,Dee Deedee,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+42a601d96008e006,train,train,https://www.flickr.com/photos/bengallagher/3084846060,ben.gallagher,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+42f20be38edecce2,train,test,https://www.flickr.com/photos/nickwallen/6061899464,Nick Allen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+42fb007aaa4b7515,train,train,https://www.flickr.com/photos/jeffgunn/3558002764,Jeff Gunn,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+43121aff25ccac8c,train,train,https://www.flickr.com/photos/sh1mmer/2511320396,Tom Hughes-Croucher,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+43819a5709ba7a97,train,train,https://www.flickr.com/photos/jam343/2048123,jam343,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+43bc935750521faa,train,train,https://www.flickr.com/photos/alreadytaken/2239370133,Piutus,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+43f52d7376ae2953,train,test,https://www.flickr.com/photos/sindre-wimberger/8062696585,Sindre Wimberger,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+43fc19986de31133,train,train,https://www.flickr.com/photos/ollesvensson/3968846461,olle svensson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+446000cf5c6d5a15,train,train,https://www.flickr.com/photos/jimcintosh/12533481304,Jim McIntosh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+44e7f5162ab3146a,train,train,https://www.flickr.com/photos/yuvalh/390179743/,Yuval Haimovits,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+45caecf13c17c707,train,train,https://www.flickr.com/photos/mattman-the-ogre/2161629528,Matt The Ogre,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4608fa54b3abc105,train,train,https://www.flickr.com/photos/applesnpearsau/16266294338,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+467434abfe329975,train,train,https://www.flickr.com/photos/applesnpearsau/16899781305,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+469d52a4010bf1ee,train,train,https://www.flickr.com/photos/sidelong/9504038043,DaveBleasdale,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+46b9dc1e94e7d2f2,train,train,https://www.flickr.com/photos/tipsfortravellers/3221507883,Gary Bembridge,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+47a3cbd0e66d6f4a,train,train,https://www.flickr.com/photos/78428166@N00/8294831269,Tony Alter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4834bfa498fecea0,train,train,https://www.flickr.com/photos/rebeccaswift/15653870095,Becca Swift,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+489785870d3d99fd,train,test,https://www.flickr.com/photos/kellinahandbasket/57180417,kellinahandbasket,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+48b48481f093c318,train,train,https://www.flickr.com/photos/55571726@N05/8143377612,dominik18s,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4a5e598715686106,train,train,https://www.flickr.com/photos/carvel/9568201605,University of Delaware Carvel REC,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4a666231358b4c85,train,train,https://www.flickr.com/photos/jeepersmedia/12956629414,Mike Mozart,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4b6647bce4dc0740,train,train,https://www.flickr.com/photos/kjgarbutt/8464692536,Kurtis Garbutt,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4b9ce185d6d5aeb3,train,validation,https://www.flickr.com/photos/banna123456/3160663120,Hannah Rosen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4ba0ae387a33f3e8,train,train,https://www.flickr.com/photos/ixmati/7974377626,Nate Angell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4c0cfee05ace3c23,train,train,https://www.flickr.com/photos/seph_swain/4659260222,Seph Swain,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4c408d33c4d1f65e,train,test,https://www.flickr.com/photos/24931020@N02/7870314782,Ozzy Delaney,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4ced7a8a485a7d8b,train,train,https://www.flickr.com/photos/buyalex/9677861359,buyalex,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4d1e300563ea4b38,train,train,https://www.flickr.com/photos/applesnpearsau/16712176168,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4d80223ee7949297,train,test,https://www.flickr.com/photos/8561899@N04/2253709573,B.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4dccb808620f724e,train,validation,https://www.flickr.com/photos/erix/4314261196,Erich Ferdinand,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4dce0c012546d8d1,train,train,https://www.flickr.com/photos/aah-yeah/4050280487,Aah-Yeah,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4edf1f2b5c074e9e,train,train,https://www.flickr.com/photos/shirleyb/4903198501,Shirley Buxton,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4ee0ff6dfabf8303,train,test,https://www.flickr.com/photos/clagnut/293615658,Richard Rutter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4ef341ed46459540,train,train,https://www.flickr.com/photos/kevinmarsh/1811512415,Kevin Marsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+500ef7bbed25b42d,train,validation,https://www.flickr.com/photos/31049636@N03/3689498561,kreepz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+502c3f56803a3c14,train,train,https://www.flickr.com/photos/princeroy/239171097/,Prince Roy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+504f561901ffca1a,train,train,https://www.flickr.com/photos/ljoljoljo/264852554,RIOKOfromJPN,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+507293481498db41,train,train,https://www.flickr.com/photos/raster/8605560001,Pete Prodoehl,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+51a4941f30288a46,train,train,https://www.flickr.com/photos/applesnpearsau/16427992986,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+51eb96d955f19d7f,train,train,https://www.flickr.com/photos/perhapstoopink/5986730851,perhapstoopink,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+51f5b042ea1fcb7d,train,train,https://www.flickr.com/photos/mdenison/16636472439/,milo-photo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5243da4ffadb6186,train,train,https://www.flickr.com/photos/56833981@N00/1695997333,Paul Eisenberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+526f4ad5e9aea182,train,train,https://www.flickr.com/photos/notahipster/4766860917,Stacy Spensley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+529ad2c2d875b5ef,train,train,https://www.flickr.com/photos/turinboy/2889603007,Turinboy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+52fa9ac106299b58,train,test,https://www.flickr.com/photos/emme-dk/11945417073,Katrine Thielke,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+530c6787d83717cb,train,train,https://www.flickr.com/photos/joyosity/9824109573,Joy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+533ee2dfc463c73a,train,validation,https://www.flickr.com/photos/66643486@N00/3280084640,uak_rock,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5351366b8bcd67bf,train,train,https://www.flickr.com/photos/applesnpearsau/12197271043,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+53912158f0b7dfce,train,validation,https://www.flickr.com/photos/97459313@N08/9256079385,Tatiana Duiker,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+539b7d996fa56356,train,train,https://www.flickr.com/photos/stevendepolo/16744162791/,Steven Depolo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+54020414f004f67b,train,train,https://www.flickr.com/photos/ohmeaghan/9473220803,Meaghan O&#x27;Malley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+553171399dba7f53,train,train,https://www.flickr.com/photos/changemaker2011/5189293652,changemaker.shop,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+55f31a9f3113ffaf,train,train,https://www.flickr.com/photos/gonmi/8171839489/,Nacho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5610993743722818,train,train,https://www.flickr.com/photos/free-stock/6827887132,Emilian Robert Vicol,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5619f87aed9e9692,train,validation,https://www.flickr.com/photos/edwarddalmulder/3701267139,Edward Dalmulder,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+56f2853f40213e7d,train,validation,https://www.flickr.com/photos/ridwan326/5670416037,Ridwan Jaafar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+579c6a3fe214d0db,train,test,https://www.flickr.com/photos/tomsaint/6080932705,Rennett Stowe,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+580308b950c6d0eb,train,test,https://www.flickr.com/photos/neogabox/3969921829,Gabriel S. Delgado C.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+58cbc4c8f0490c94,train,validation,https://www.flickr.com/photos/scazon/5635527314,Scazon,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+592180124eb246e1,train,test,https://www.flickr.com/photos/agroni/215407415,Agron Istrefi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5965f32990ee3bdb,train,train,https://www.flickr.com/photos/cambodia4kidsorg/49495774,Cambodia4kids.org Beth Kanter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+597f27f1d0bb088a,train,test,https://www.flickr.com/photos/kankan/47077804,Kanko*,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+59bc584bb13972c2,train,train,https://www.flickr.com/photos/nsalt/3045904706,Nick Saltmarsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+59f42f5e360fb8a1,train,validation,https://www.flickr.com/photos/87007001@N04/16507310765,Shaun Fisher,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5aeeff92f0d3978b,train,train,https://www.flickr.com/photos/rachelmargaret/2129230429,Rachel Zack,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5b18f0bd3eddcb77,train,train,https://www.flickr.com/photos/zimpenfish/16322834740,rjp,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5b5482686c6cce77,train,test,https://www.flickr.com/photos/dominik/6169735386,Dominik Schwind,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5b7ab52b80e54cbc,train,train,https://www.flickr.com/photos/geekgirlunveiled/4590171742,Stacey~,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5bed6fc231e0168f,train,test,https://www.flickr.com/photos/7184189@N04/3533724562,knuton,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5c4e736071dfdf8a,train,train,https://www.flickr.com/photos/applesnpearsau/16453985775,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5da30ddbfb24996c,train,train,https://www.flickr.com/photos/leshaines123/10976400075/,Les Haines,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5dab54ac22b49c1b,train,test,https://www.flickr.com/photos/exclusive-distribution/9415441472,Exclusive Distribution,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5e7ba16ec351a172,train,train,https://www.flickr.com/photos/cogdog/5554595755,Alan Levine,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5ed09238ffb1c72f,train,train,https://www.flickr.com/photos/richardnorth/7030798527,Richard North,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5f1c144d21a6c0a9,train,train,https://www.flickr.com/photos/nsalt/2809006820,Nick Saltmarsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5f303b6932707c09,train,train,https://www.flickr.com/photos/arndog/2206650307,Arnold Gatilao,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5f3d754e388390ee,train,train,https://www.flickr.com/photos/scottprudence/16023408177,Scott Prudence,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5f7ccf1cf86d5ec1,train,train,https://www.flickr.com/photos/22865921@N07/2594843718,Nikki L.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5f7f58b3cc39e973,train,train,https://www.flickr.com/photos/gonmi/6452273353,Nacho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+607d4047a954ba86,train,train,https://www.flickr.com/photos/briannaorg/2123445123,Brianna Privett,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+60860cb2b27ef30a,train,train,https://www.flickr.com/photos/applesnpearsau/16452215751,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+60d3c52e0b94e6ff,train,train,https://www.flickr.com/photos/santaolalla/5658394068,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+60e08d2cc8fadc67,train,train,https://www.flickr.com/photos/forest-and-kim/18138910629,Forest Starr and Kim Starr,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+610da8dca5905588,train,train,https://www.flickr.com/photos/fruitnet/2397987987,Fruitnet.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+621d666570933209,train,validation,https://www.flickr.com/photos/avenefica/6070188534,Avia Venefica,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+622f116751cd404f,train,train,https://www.flickr.com/photos/ericinreallife/4335537407,Eric Nielsen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+626b7fd953d89d15,train,train,https://www.flickr.com/photos/veganfeast/4852450264,Vegan Feast Catering,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+62d100326bad961a,train,test,https://www.flickr.com/photos/inkdroid/12757489475,Ed Summers,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+62f4a4ffb8881555,train,train,https://www.flickr.com/photos/ckelly/2141830104,Chris Kelly,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+62fa13af3497a54f,train,validation,https://www.flickr.com/photos/firsttubedotcom/2350324309,Adam S,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+639c234afcb806b3,train,train,https://www.flickr.com/photos/eliazar/3047041157/,Eliazar Parra Cardenas,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+63c62bf86e03f5e4,train,test,https://www.flickr.com/photos/puck777/2979232582,John Ong,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+648c67e2b68ce5c8,train,train,https://www.flickr.com/photos/78695820@N08/15498416451,blikss,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+64b93fdec8487a1c,train,validation,https://www.flickr.com/photos/tuchodi/16018550713,tuchodi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+64eb2a95572dceb9,train,train,https://www.flickr.com/photos/egoant/15991171615,Aaron,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6524d63e2f18d65b,train,train,https://www.flickr.com/photos/hepp/15110355508,erik forsberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+672649d03eb7248b,train,validation,https://www.flickr.com/photos/claudio_calvao/3306574137,Claudio Calvao,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6755c154b773c535,train,train,https://www.flickr.com/photos/cambodia4kidsorg/49495870,Cambodia4kids.org Beth Kanter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+68680ccd8ddd089c,train,train,https://www.flickr.com/photos/dogpaste/1089785051,giant mice kill rabbits,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+689a954a8264abc8,train,train,https://www.flickr.com/photos/lindatrawnik/4704430376,kinwart,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+689c51c710d2e347,train,train,https://www.flickr.com/photos/kiskadee_3/16162023525,Don Henise,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+68b0707fd67bee68,train,train,https://www.flickr.com/photos/apfelherz/135013823,Apfelherz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+690f7369cb3bc74e,train,train,https://www.flickr.com/photos/tusnelda/5869568736/,storebukkebruse,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+69514edae5335ad1,train,train,https://www.flickr.com/photos/medea_material/850184724,medea_material,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+69f3f3889793e68e,train,validation,https://www.flickr.com/photos/yashna13/6120788322,M Yashna,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6a35070b50d3cb1a,train,train,https://www.flickr.com/photos/maxkiesler/2614341465/,Max Kiesler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6a367a929795a136,train,train,https://www.flickr.com/photos/phileole/1151382207,phileole,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6a3e85d58b22acc3,train,train,https://www.flickr.com/photos/jeepersmedia/14927315826,Mike Mozart,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6bc89d4e54a687d6,train,train,https://www.flickr.com/photos/63723146@N08/20841467718,david pacey,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6c197a345af77700,train,validation,https://www.flickr.com/photos/erix/7156015170,Erich Ferdinand,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6cb1d3824a9d0961,train,train,https://www.flickr.com/photos/santaolalla/16186722990,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6cd243260c4d97b6,train,train,https://www.flickr.com/photos/vintage19something/5999750817/,Gerrilynn Nunley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6d912b7f9a4a6be1,train,train,https://www.flickr.com/photos/scotnelson/15220714325,Scot Nelson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6df95fd977ae5381,train,train,https://www.flickr.com/photos/mescon/3465595358,Erik Söderström,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6e9f89a2758892d3,train,validation,https://www.flickr.com/photos/_fxr/2335186114,_FXR,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6ea2da0d1114cda1,train,train,https://www.flickr.com/photos/gonmi/7598127490/,Nacho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6ed98912547da566,train,train,https://www.flickr.com/photos/43334679@N03/15344572546,Fran Urbano,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6fac36d8e27c4976,train,train,https://www.flickr.com/photos/jennycu/8719663920,jencu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6fc5a8dbe470e8fc,train,test,https://www.flickr.com/photos/growforfood/5868182558,Richard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+70224e3e437a7983,train,validation,https://www.flickr.com/photos/vialbost/6318735216,Frédérique Voisin-Demery,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+702f8c8ebbdda5fc,train,train,https://www.flickr.com/photos/lpetflo/15381085255,lpetflo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+70d4890ac04a702a,train,train,https://www.flickr.com/photos/iphotouploadedit/4555798339,mysonisusingthisaccount,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7123663c329b9e63,train,train,https://www.flickr.com/photos/foodista/2962723974/,Foodista,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+718a423f1a9b7aba,train,train,https://www.flickr.com/photos/taramarie/1713184366,Tara Schmidt,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+71ab834ee54cd9e5,train,train,https://www.flickr.com/photos/jakeliefer/2588268577,jakeliefer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+720e6797dd42dec0,train,train,https://www.flickr.com/photos/maurina/7553951134,Maurina Rara,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+72555460c8c14f71,train,train,https://www.flickr.com/photos/10390684@N07/5942638834,Sammis Reachers,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+727463222f79e778,train,validation,https://www.flickr.com/photos/openlife/6231776442,Martin von Haller Groenbaek,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+728b3bf9f355ca6d,train,train,https://www.flickr.com/photos/therichbrooks/3033228912,Rich Brooks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+729fff31d33044b6,train,train,https://www.flickr.com/photos/dragontomato/3051430296,Andrew_Writer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+72c72b0b3a187b87,train,train,https://www.flickr.com/photos/stone-soup/3866430217,jules,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+72d180f7445b817c,train,train,https://www.flickr.com/photos/applesnpearsau/12600581173,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+732deffca65dfc59,train,train,https://www.flickr.com/photos/gazeronly/7148561735,torbakhopper,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+737e8a5b45c51be9,train,train,https://www.flickr.com/photos/applesnpearsau/19353323509,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7402eddf9fb8c9ec,train,test,https://www.flickr.com/photos/26923422@N07/2673380373,Ran Zwigenberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7498299e2baa2d0d,train,train,https://www.flickr.com/photos/aidanwojtas/5879866927,Aidan,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+74b1d6fed09b9423,train,validation,https://www.flickr.com/photos/randysonofrobert/347327376,Randy Robertson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+74c8b4869dd1b12b,train,train,https://www.flickr.com/photos/eekim/21019449108,Eugene Kim,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+74f7ee3f136b2d5f,train,train,https://www.flickr.com/photos/robbertholf/14824454340,Rob Bertholf,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7522d7c44a27126c,train,train,https://www.flickr.com/photos/29233640@N07/9736414217,Robert Couse-Baker,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7525954e3d03143d,train,train,https://www.flickr.com/photos/franklinparklibrary/15499507542,Franklin Park Library,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+75ae0851fd69cf84,train,train,https://www.flickr.com/photos/applesnpearsau/15831424344,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+75d8d9e4ca40f38d,train,validation,https://www.flickr.com/photos/hide10/14053149843/,Hideto KOBAYASHI,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+75f86b8970fb8850,train,train,https://www.flickr.com/photos/applesnpearsau/16452109621,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+76157e2b65fa0d1f,train,train,https://www.flickr.com/photos/tomtolkien/4213688766,Thomas Tolkien,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7639be794e7c4264,train,train,https://www.flickr.com/photos/yuko_ppp/4701953881,Yuko Hara,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+777db5187bd548c0,train,test,https://www.flickr.com/photos/wildwoman/5594702553,Gill Wildman,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+786afa40d01ad6be,train,validation,https://www.flickr.com/photos/nordstrandqueen/5637242141,Steffi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+78e893f3ee0e1b92,train,train,https://www.flickr.com/photos/clairity/245358461,Sharon Mollerus,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+790839da54fc9600,train,validation,https://www.flickr.com/photos/jennifrog/68043978,Jenny Mealing,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7921321a0fa2edf9,train,test,https://www.flickr.com/photos/j_ami/8464856452,J_ami,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7926628d37d66771,train,train,https://www.flickr.com/photos/jasonsandeman/5867989070,Jason Sandeman,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+79dd006d2861149f,train,train,https://www.flickr.com/photos/rachelhathaway/4855858154,Rachel Hathaway,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7a257749c84458d7,train,train,https://www.flickr.com/photos/applesnpearsau/19945021679,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7a2a5c2296f48b3b,train,train,https://www.flickr.com/photos/adamraoof/3353594754,Adam Raoof,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7a35e157f02bb9e4,train,train,https://www.flickr.com/photos/32225523@N00/298251363,Justin Grandfield,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7adf3342fd098963,train,train,https://www.flickr.com/photos/librariesrock/16815769953,Carol VanHook,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7b4a386af3aaf077,train,train,https://www.flickr.com/photos/nmcqueenphotography/15746906808,Nathaniel McQueen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7c43bbdaf70707c5,train,test,https://www.flickr.com/photos/cbertel/2782182856,cbertel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7d1e052bae2c6fd0,train,train,https://www.flickr.com/photos/markhillary/15310553483,Mark Hillary,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7d6428c867eafe8d,train,train,https://www.flickr.com/photos/triggerhappy09/3298150267,Brida Anderson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7d9f3d0c7c4be233,train,train,https://www.flickr.com/photos/cathedraljack/11885708874,JackPeasePhotography,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7db3ac9d1273d8ea,train,train,https://www.flickr.com/photos/gauravonomics/10794762503,Gaurav Mishra,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7e176350e5c025ca,train,train,https://www.flickr.com/photos/23024164@N06/3732537957,Damian Gadal,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7ea5b9a90d2aebc8,train,train,https://www.flickr.com/photos/44412176@N05/4086175876,gorfor,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7ec0563820191541,train,test,https://www.flickr.com/photos/selma90/3675162262,Selma Broeder,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7f772cbcce4c94ac,train,train,https://www.flickr.com/photos/coolinsights/5148358025,Walter Lim,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7fc22c6fb981184c,train,train,https://www.flickr.com/photos/_rmt_/4019056071,Ritesh Man Tamrakar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8009afb94c3f3bc0,train,train,https://www.flickr.com/photos/nhoulihan/4214082159,InAweofGod&#x27;sCreation,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+803bf77509fc13a6,train,train,https://www.flickr.com/photos/timothykrause/9437636859,Timothy Krause,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8071caaa049a4cc1,train,train,https://www.flickr.com/photos/indi/7989325879,Indi Samarajiva,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+81013b9603211811,train,train,https://www.flickr.com/photos/tusnelda/7008342267,storebukkebruse,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+820cc6b822d3886e,train,train,https://www.flickr.com/photos/joe57spike/5459634474,Joe Lodge,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8369a3adafaf9a1e,train,validation,https://www.flickr.com/photos/mukluk/288925731,Dano,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8373a22dbf1ca149,train,train,https://www.flickr.com/photos/chpaquette/3880942095,Christopher Paquette,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+839a08e17cdbd22b,train,test,https://www.flickr.com/photos/thaigov/5585120865,Abhisit Vejjajiva,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+868a13a5f6cf0598,train,train,https://www.flickr.com/photos/kaichanvong/15078892404,Kai Chan Vong,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+86e099eee5d69431,train,train,https://www.flickr.com/photos/sewtechnicolor/8645462845,Kristin,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+87c07e58650eb13f,train,train,https://www.flickr.com/photos/londonlooks/4972887015,London looks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+87eea574340d5d48,train,train,https://www.flickr.com/photos/wilsonhui/16615215330,Wilson Hui,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+887941722b2975be,train,train,https://www.flickr.com/photos/quinet/8016273678,Thomas Quine,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+89082d611f576fb9,train,validation,https://www.flickr.com/photos/mirven/5400933239,Marcus Irven,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8947839989306e28,train,train,https://www.flickr.com/photos/the12thplaya/4716238673,the12thplaya,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+899cef068844ac12,train,train,https://www.flickr.com/photos/zeevveez/5933448312,zeevveez,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+89ebfafcb6e76a07,train,train,https://www.flickr.com/photos/yto/5833732077,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+89ed54d428adb296,train,test,https://www.flickr.com/photos/snaks/7532313220,k.steudel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8a32ad6d6dcc35ab,train,test,https://www.flickr.com/photos/sixteenmilesofstring/16277957808,Timothy Vollmer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8a7d0c2c1aaed7c8,train,train,https://www.flickr.com/photos/ana_fuji/8035623434,Ana Fuji,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8a7d89342770e3e5,train,train,https://www.flickr.com/photos/yto/5673417139,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8ab2d0cf8c0f5f0e,train,train,https://www.flickr.com/photos/sketch22/407246642,Nathan Borror,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8bf50cfd59ffd3d2,train,train,https://www.flickr.com/photos/jmurawski/396282066,Jennifer Murawski,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8cb8d335cd1e0ffa,train,test,https://www.flickr.com/photos/77947059@N05/14880985185,Poofjunior,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8d136404de37a041,train,train,https://www.flickr.com/photos/jefflen/3378938642,Hungju Lu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8e3a691417a509a4,train,train,https://www.flickr.com/photos/notahipster/3522778372/,Stacy Spensley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8e9fb0bc4b2ad9b9,train,test,https://www.flickr.com/photos/bonsoni_uk/14196627711,Bonsoni.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8f9b793d15d9f122,train,train,https://www.flickr.com/photos/applesnpearsau/16452198911,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+906ff6280ace60d8,train,train,https://www.flickr.com/photos/40385177@N07/7983938449,nociveglia,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+90cca5b0354cd6ec,train,test,https://www.flickr.com/photos/philossofia/5009996994,jProgr,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+912bbcf3bafd620f,train,train,https://www.flickr.com/photos/124749223@N04/16606897504,Kevin Duong,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9160e06c18b2d37a,train,train,https://www.flickr.com/photos/nestorgalina/2383281642,Nestor Galina,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+916ea3452f1040ab,train,train,https://www.flickr.com/photos/littlemisspurps/8505121980/,Becks,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+91b688aa180b66c2,train,test,https://www.flickr.com/photos/anantablamichhane/839068663,Ananta Bhadra Lamichhane,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+927f662001948e85,train,train,https://www.flickr.com/photos/maehabasolo/9707492163,Renzelle Mae Abasolo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+92ce0a5e8f76eafc,train,validation,https://www.flickr.com/photos/geishaboy500/99904042,THOR,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+93fcb43a34763b45,train,validation,https://www.flickr.com/photos/jblmmwr/16954290706,JBLM  MWR,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+942457b85a0729da,train,train,https://www.flickr.com/photos/etwood/56166020,Evan Wood,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9445df3712a111a5,train,train,https://www.flickr.com/photos/jennerosity/8560219305,Jennifer Feuchter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+948849ea8b1cb5fb,train,train,https://www.flickr.com/photos/78428166@N00/4386242818,Tony Alter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9499dfcd26b6962b,train,train,https://www.flickr.com/photos/darinrmcclure/8444409671,Darin McClure,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+94de58da0f25a821,train,validation,https://www.flickr.com/photos/galant/1399488214,thebittenword.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+94f131d7182f992d,train,train,https://www.flickr.com/photos/lauriej/4915750462,Laura James,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+94f984f7fdf51a29,train,train,https://www.flickr.com/photos/applesnpearsau/11844811146,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+950926e16f1ff6b8,train,train,https://www.flickr.com/photos/53384689@N06/4969986214,marycat879,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+951aa209dc3dd6b2,train,train,https://www.flickr.com/photos/applesnpearsau/16452188861,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+96a61ddecb61f10c,train,train,https://www.flickr.com/photos/hile/15953706355,Helen Penjam,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+972fac3f8bc4c0f5,train,train,https://www.flickr.com/photos/rachelhathaway/4862830807,Rachel Hathaway,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+976214d0fa88ebf0,train,train,https://www.flickr.com/photos/applesnpearsau/15833902963,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+97fa737eb96b9127,train,train,https://www.flickr.com/photos/sarahbaker/272685663,S B,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+98c194693494a5a3,train,validation,https://www.flickr.com/photos/yourmildura/11217820495,Your Mildura,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+995cba851d7ead6f,train,train,https://www.flickr.com/photos/75001512@N00/5406497022,Joel Kramer,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+99a84fe1e49c3655,train,train,https://www.flickr.com/photos/40648063@N06/16769180065,Jen Knoedl,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9a94771ecbe28f1a,train,train,https://www.flickr.com/photos/freechristiangraphics/8623967718,Dr. Johnson Cherian,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9af5e9a65d823346,train,train,https://www.flickr.com/photos/insideology/8128330357,annie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9b2c9ea92396d984,train,train,https://www.flickr.com/photos/roolrool/4412115730,Rool Paap,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9b2d0872f369d0f8,train,train,https://www.flickr.com/photos/61192399@N04/10559219705,Katie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9ba2a510cb85648d,train,test,https://www.flickr.com/photos/timwilson/15528879106,Tim Wilson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9bf0e667c2fa03d8,train,test,https://www.flickr.com/photos/57412095@N05/5594412594,A Yee,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9d243fd3460e04fb,train,train,https://www.flickr.com/photos/kaeru/8500654854,Kars Alfrink,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9dbf8bdbe67c6a32,train,train,https://www.flickr.com/photos/djackmanson/5795780956,David Jackmanson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9ef1fda32619b08e,train,test,https://www.flickr.com/photos/46722918@N08/7550810280,Carnivore Locavore,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9f0df430e2804de0,train,validation,https://www.flickr.com/photos/13522070@N06/5814773450/,bogoni,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a041d8413eff2825,train,train,https://www.flickr.com/photos/lipstickproject/10529113714,JMacPherson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a10b08eb1f949e54,train,validation,https://www.flickr.com/photos/carmichaellibrary/4078182607,carmichaellibrary,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a10b3fa1aba73f24,train,train,https://www.flickr.com/photos/bopuc/400492239,Bopuc,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a1a21212960595ca,train,train,https://www.flickr.com/photos/13mx/15013290205,13mx,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a1c24b949b2cb26d,train,train,https://www.flickr.com/photos/free-stock/4900266642,Emilian Robert Vicol,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a229cf2f634e3584,train,train,https://www.flickr.com/photos/turinboy/2890436820,Turinboy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a2b98b1864914c66,train,train,https://www.flickr.com/photos/ivax/5336111089,Xavier Delgado Ramiro,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a34275c238d98efa,train,validation,https://www.flickr.com/photos/tsaiproject/6706408075,tsaiproject,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a37ece33a023510b,train,validation,https://www.flickr.com/photos/bazbizsf/7980484709,BazaarBizarreSF,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a3ac1ee76e3a06b9,train,train,https://www.flickr.com/photos/nemariella/6745625655,Anne-Marii,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a410e8a1518de1b9,train,validation,https://www.flickr.com/photos/46183897@N00/2427305116,Robert Nunnally,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a4dd74f9b889d726,train,train,https://www.flickr.com/photos/rocketjim54/49223935,jim simonson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a4dd75d633c1d657,train,validation,https://www.flickr.com/photos/cjmartin/11019327913,Chris Martin,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a50e84a2572ae3c7,train,train,https://www.flickr.com/photos/pat_ossa/5581461560,momentcaptured1,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a53301ea630edba6,train,train,https://www.flickr.com/photos/nikboi/8067250690,Nik,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a5a941f6952ae65b,train,train,https://www.flickr.com/photos/denisdervisevic/4945712271,Denis Dervisevic,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a60913127c5932c7,train,train,https://www.flickr.com/photos/88709139@N08/15610709785,Media Mike Hazard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a642ee560dd86743,train,train,https://www.flickr.com/photos/vauvau/4358619695,Clemens v. Vogelsang,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a6d968f10d2fbef9,train,train,https://www.flickr.com/photos/icanchangethisright/15437259036/,Bradley Gordon,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a6fa6e875d6ae7fd,train,validation,https://www.flickr.com/photos/qjotennis/4252374718,s.h.u.t.t.e.r.b.u.g,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a7b77b182a5873e9,train,train,https://www.flickr.com/photos/malfet/1096603960,Nikita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a872c101349ba491,train,validation,https://www.flickr.com/photos/bhoard/3878531806,Brent Hoard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a88beaecdddeb564,train,train,https://www.flickr.com/photos/ana_cotta/2961386125,Ana_Cotta,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a8a3f65f00052bda,train,validation,https://www.flickr.com/photos/katerha/10541100134,Kate Ter Haar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a8f019048b309218,train,train,https://www.flickr.com/photos/rainsong/4399935757,Ali from Riyadh : ),https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a8ff8a7b30e2d957,train,test,https://www.flickr.com/photos/shinyredballoon/2863386274,Barbie Luz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a9fad037ee0278c7,train,train,https://www.flickr.com/photos/spakattacks/101966144,Amanda,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+aa0c8466e5782bf7,train,train,https://www.flickr.com/photos/walkn/3379933657,walknboston,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+aa7705311eeb1c28,train,validation,https://www.flickr.com/photos/61800045@N02/12396431443,bertholf,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ab20d3191a65bf23,train,train,https://www.flickr.com/photos/selmer/3012633844,Selmer van Alten,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ac281598fbc80b59,train,train,https://www.flickr.com/photos/alexa627/3059882605,Alexa,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ac71b688372afd49,train,train,https://www.flickr.com/photos/smarinha/5423245062/,Smarinha,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+acf80b8ce25746c0,train,train,https://www.flickr.com/photos/flegido/16477342219,Alfonso Legido,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+adf0f18fbbb572e2,train,train,https://www.flickr.com/photos/applesnpearsau/11923006023,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+af19e1e97ec332b3,train,train,https://www.flickr.com/photos/47283811@N06/14926657121,Cornelia Kopp,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b0306b97c7a9c21b,train,train,https://www.flickr.com/photos/47421998@N08/4379350135,Gary Owens,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b1e52f15caec23c3,train,validation,https://www.flickr.com/photos/vincentteeuwen/13079147334,Vincent Teeuwen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b24edf15aedcffce,train,train,https://www.flickr.com/photos/chriscruises/15689627831,Chris Owen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b2b4fde8435b8277,train,test,https://www.flickr.com/photos/mattjiggins/3942902504,Matt Jiggins,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b32e4a99ac9a4e9c,train,train,https://www.flickr.com/photos/yto/5962713898,Tatsuo Yamashita,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b35d44ba2313c89c,train,train,https://www.flickr.com/photos/stone-soup/7108633175,jules,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b3f240163d5c603f,train,test,https://www.flickr.com/photos/ruthanddave/498405676,Ruth Hartnup,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b3faaf116d45d9af,train,train,https://www.flickr.com/photos/ericabreetoe/9404882790,FromSandToGlass,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b45601a88c3f48ee,train,test,https://www.flickr.com/photos/fire_brace/5734958,Keith Hall,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b473643bff4facf1,train,train,https://www.flickr.com/photos/notahipster/4405999008,Stacy Spensley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b59bd491687cefea,train,train,https://www.flickr.com/photos/dogpaste/531743790,giant mice kill rabbits,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b5c57763b0dad42c,train,validation,https://www.flickr.com/photos/21524179@N08/3935707212,nerissa&#x27;s ring,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b5db19bf61c0222c,train,train,https://www.flickr.com/photos/applesnpearsau/16268049287,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b60a5717c8373833,train,train,https://www.flickr.com/photos/foodista/3749162351,Foodista,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b682bb92607b392f,train,train,https://www.flickr.com/photos/dennajones/2328097288,Denna  Jones,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b6fb83d9e81594cd,train,validation,https://www.flickr.com/photos/rodrigomezs/5226698697,Rodrigo Gómez Sanz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b787a3c38db4675c,train,train,https://www.flickr.com/photos/stilgherrian/11330633763,Stilgherrian,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b83c9000cbb4f94b,train,train,https://www.flickr.com/photos/shinyasuzuki/8017163404,Shinya Suzuki,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b87bb9d6db36a333,train,validation,https://www.flickr.com/photos/waltstoneburner/5500391897,Walt Stoneburner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b96617249dd370d7,train,test,https://www.flickr.com/photos/13777424@N04/4599525334,t_and_cake,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b96b42ebe6d6eeee,train,train,https://www.flickr.com/photos/basykes/2217856400,Bev Sykes,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b9ef8e2e4b283304,train,train,https://www.flickr.com/photos/hans-westbeek/1064532603/,Hans Westbeek,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+bad0b90db8cae935,train,train,https://www.flickr.com/photos/68147320@N02/15294529005,T.Tseng,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+bb199b34c5805576,train,test,https://www.flickr.com/photos/natalie419/15932769695,natalie419,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+bce5b155d1acdbb6,train,train,https://www.flickr.com/photos/vecciora/7864003184,vecciora,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+be7f9245e222c4c4,train,train,https://www.flickr.com/photos/artlung/15529039665,Joe Crawford,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+becc028793504bdc,train,validation,https://www.flickr.com/photos/anelagerqvist/4221315621,Ane Lagerqvist,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+bfa712a0992f6f49,train,train,https://www.flickr.com/photos/satanoid/161718485,satanoid,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+bfbc16dcf70d7882,train,train,https://www.flickr.com/photos/brownpau/6558283203,brownpau,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c066e1782a77c5d6,train,test,https://www.flickr.com/photos/128448932@N03/15875154862,jaspernoordam,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c097b6e1ae80fc02,train,test,https://www.flickr.com/photos/yurayura/3034028285,yurayura_naoko,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c0ca35085c7bb284,train,train,https://www.flickr.com/photos/joyosity/3301011685,Joy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c10542b2dfb37991,train,validation,https://www.flickr.com/photos/sadsnaps/4612391652,Steven Damron,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c1621b068a325885,train,train,https://www.flickr.com/photos/joyosity/3322911075,Joy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c1bb1f26f2475e44,train,train,https://www.flickr.com/photos/shinyasuzuki/8017159627,Shinya Suzuki,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c2138376d54e92cb,train,train,https://www.flickr.com/photos/jhritz/152854536,John Hritz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c249e0992ae6afe5,train,train,https://www.flickr.com/photos/midorisyu/2355952038,midorisyu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c26489dcb67c63d5,train,test,https://www.flickr.com/photos/sodigital/3785475583,jimsohn1,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c27b9897fb8bca68,train,train,https://www.flickr.com/photos/lo_and_behold/6957089241,Shrie Bradford Spangler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c2a2d25f644491a2,train,train,https://www.flickr.com/photos/jaumescar/5683978386,Jaume Escofet,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c2c19be58ed7280b,train,validation,https://www.flickr.com/photos/wolfsavard/5391427542/,Laura Bittner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c2d68d42030199a1,train,train,https://www.flickr.com/photos/keesromkes/7738828640,Kees Romkes,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c332da5094b0fe19,train,train,https://www.flickr.com/photos/grongar/6020203896,Rebecca Siegel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c332f684568eddee,train,test,https://www.flickr.com/photos/75894308@N03/6898534090,J Marsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c340366b638d1814,train,validation,https://www.flickr.com/photos/bptakoma/4571255308/,bptakoma,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c46d472874803c79,train,train,https://www.flickr.com/photos/biscotte/3278581976,sophie &amp; cie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c52b28d51a0c45b9,train,test,https://www.flickr.com/photos/dichohecho/3810703121,Sarah,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c552e01cc9f3f0be,train,validation,https://www.flickr.com/photos/tuchodi/16717476911,tuchodi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c5a7163f13691423,train,train,https://www.flickr.com/photos/thecampbells/10393409444,Shawn Campbell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c68a48b9a1492e70,train,validation,https://www.flickr.com/photos/jblyberg/5347034596,John Blyberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c6d837e74eccd9a0,train,test,https://www.flickr.com/photos/gaby1/12150859086,Gabriel González,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c7a9808883ed6ab2,train,train,https://www.flickr.com/photos/stevendepolo/19885921000,Steven Depolo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c8ee841a83b43068,train,train,https://www.flickr.com/photos/71430589@N02/8596717438,Amazing Almonds,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c97729ae3c211d0f,train,test,https://www.flickr.com/photos/featheredtar/2261291712,Joel Penner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ca9208c1fe502edb,train,test,https://www.flickr.com/76992199@N00/5078821670/,Gipuntoe / exesofblu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cbca506cf823c639,train,validation,https://www.flickr.com/photos/donhomer/13989771806,Michael Bentley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cc48c73b8406f7c8,train,train,https://www.flickr.com/photos/free-stock/4899674471,Emilian Robert Vicol,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cc613ebe860b5170,train,train,https://www.flickr.com/photos/78719975@N00/348736619,walktowork,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cc96d7e6badc11af,train,train,https://www.flickr.com/photos/26023255@N03/9026922214,Jenifer Corrêa,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cdb87dbe610e9f63,train,train,https://www.flickr.com/photos/61192399@N04/14144489488,Katie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cece28f8545d6af5,train,test,https://www.flickr.com/photos/dumbledad/17687115554,Tim Regan,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cef74fd72d16d204,train,test,https://flickr.com/60179301@N00/19920034090,Ben Sutherland,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cf2db30d704d71e4,train,test,https://www.flickr.com/photos/thebusybrain/2492945625,TheBusyBrain,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cfc18f8686bf20af,train,train,https://www.flickr.com/photos/newamsterdammarket/8192084444,New Amsterdam Market,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cfddfa3e070d0af0,train,train,https://www.flickr.com/photos/lablasco/8191184982,Lablascovegmenu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+commons-artificial-fruits,train,train,https://commons.wikimedia.org/wiki/File:Artificial_fruits.jpg,Julian Murillo,https://creativecommons.org/licenses/by-sa/4.0/,,Ручная проверка команды
+commons-artificial-park,train,validation,https://commons.wikimedia.org/wiki/File:Artificial_fruit.JPG,AntanO,https://creativecommons.org/licenses/by-sa/4.0/,,Ручная проверка команды
+commons-plastic-apples,train,validation,https://commons.wikimedia.org/wiki/File:Plastic_apples_and_lemons_in_sunshine_as_home_staging.jpg,Daniel Case,https://creativecommons.org/licenses/by-sa/4.0/,,Ручная проверка команды
+d063738ddb1cd0b7,train,test,https://www.flickr.com/photos/dullhunk/5453701353,Duncan Hull,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d0afc3b39d3523d5,train,train,https://www.flickr.com/photos/midorisyu/2355116575,midorisyu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d0dcfccec7091d4b,train,train,https://www.flickr.com/photos/rvoegtli/8172201880,Rosmarie Voegtli,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d14dc4bd08ccaa3d,train,train,https://www.flickr.com/photos/madebymark/3744923766,Mark McElroy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d18f0fe3c620cfec,train,test,https://www.flickr.com/photos/misskukoljac/16680941695,nevena  kukoljac,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d207b14cdf12fd65,train,train,https://www.flickr.com/photos/apfelherz/97115500,Apfelherz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d28d853f0c6f5640,train,train,https://www.flickr.com/photos/jacobs_cb/6181875784,Jacobs - Creative Bees,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d2a5bb6d3537536a,train,train,https://www.flickr.com/photos/nucadsenac/492592124,Nucad Senac-CE,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d2d3bb2345399b5f,train,train,https://www.flickr.com/photos/calliope/1472332482,liz west,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d2f69be6aee00759,train,train,https://www.flickr.com/photos/johannakoll/11119233475,johanna kollmann,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d325693b124aaa17,train,train,https://www.flickr.com/photos/izik/4892944342,Isaac Wedin,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d369913638f28591,train,train,https://www.flickr.com/photos/nasos3/3333040124,Thanasis Anastasiou,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d392e58892ab685b,train,train,https://www.flickr.com/photos/applesnpearsau/16277438774,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d3e38ad7bb359938,train,test,https://www.flickr.com/photos/tenerife/168193936,secrettenerife.co.uk,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d3f342a4979c4f57,train,train,https://www.flickr.com/photos/somegeekintn/3553436756/,Casey Fleser,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d692bd1759ce3aa8,train,train,https://www.flickr.com/photos/pestoverde/3153054703,Maurizio Pesce,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d6abf50e87693172,train,train,https://www.flickr.com/photos/travelmate2021/3403356315,東大策略顧問有限公司,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d71894b2fb037f59,train,train,https://www.flickr.com/photos/jlcernadas/8744425286,Jose Luis Cernadas Iglesias,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d787ca9fb579fc45,train,test,https://www.flickr.com/photos/darwinbell/295948051,darwin Bell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d7d98d566a956034,train,train,https://www.flickr.com/photos/pugno_muliebriter/5398894145,Nancy Sims,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d7ec17d3ad680975,train,validation,https://www.flickr.com/photos/galant/638187431,thebittenword.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d853167e41ec6b42,train,validation,https://www.flickr.com/photos/bhoard/3695050414,Brent Hoard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d9c5375ee22fd55e,train,train,https://www.flickr.com/photos/bakaotaku/5983092577,Charlie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d9dbe693bbac5e9f,train,train,https://www.flickr.com/photos/mauroescritor/11094065415,MAURO CATEB,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dadce8da28945d49,train,train,https://www.flickr.com/photos/vialbost/8160646731,Frédérique Voisin-Demery,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dae61671378cff05,train,train,https://www.flickr.com/photos/65424785@N06/10753831943,hieutrtran,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+db3e29c916614e26,train,train,https://www.flickr.com/photos/richardnorth/7037225197,Richard North,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+db81bf7960b9c894,train,train,https://www.flickr.com/photos/jaumescar/5683977710,Jaume Escofet,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dc914e83fd86d448,train,test,https://www.flickr.com/photos/waferboard/4034122575,waferboard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dd85eb4173139de0,train,train,https://www.flickr.com/photos/stephaniewatson/3983972479,Stephanie Watson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dd9392a872495f4a,train,train,https://www.flickr.com/photos/fire_eyes/15190217742,Fire_Eyes,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dd95ee5a42971197,train,train,https://www.flickr.com/photos/rvoegtli/21751251112,Rosmarie Voegtli,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ddb78eb934b84abe,train,train,https://www.flickr.com/photos/catorze/5610114590,Javier Leiva,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+de9f7b539744e041,train,test,https://www.flickr.com/photos/evert-jan/516085819,Everjean,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ded89b69c7399ae2,train,train,https://www.flickr.com/photos/srslyguys/4252898940,srslyguys,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dee637f89f3cfa08,train,train,https://www.flickr.com/photos/29233640@N07/4246379779,Robert Couse-Baker,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+df183e9210471a67,train,validation,https://www.flickr.com/photos/santaolalla/6777241443,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+df7e68b25fe60ac2,train,validation,https://www.flickr.com/photos/nmarritz/4015124823,nmarritz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e0317f4a391a3b0f,train,validation,https://www.flickr.com/photos/kitkaphotogirl/7304882772,Christine Majul,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e0feba40525b0ecf,train,train,https://www.flickr.com/photos/shkumbin/868883520,Shkumbin Saneja,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e13667939a3ea207,train,train,https://www.flickr.com/photos/coquithechef/7587350162,Coqui the Chef,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e2a3c592f82597cf,train,train,https://www.flickr.com/photos/chronovore/6658786815,Brian Wanamaker,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e2ac271b7ee4fb5d,train,train,https://www.flickr.com/photos/aidanmorgan/8092977916,John Morgan,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e300221dcd27cce5,train,train,https://www.flickr.com/photos/applesnpearsau/12197026185,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e300bfe33703ccf5,train,train,https://www.flickr.com/photos/gilest/20007195011,Giles Turnbull,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e3c0fb856bced812,train,train,https://www.flickr.com/photos/rjbailey/19595339259,Ron Bailey,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e430692b942acc66,train,train,https://www.flickr.com/photos/glenbowman/10885194643/,Glen Bowman,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e443c1176a83f24c,train,train,https://www.flickr.com/photos/borkurdotnet/4271563539,Börkur Sigurbjörnsson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e44c4c2a47fd2e62,train,train,https://www.flickr.com/photos/santaolalla/6286671071,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e4a6474363e26441,train,train,https://www.flickr.com/photos/richardnorth/7037250865,Richard North,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e4f7e4f718a11bd5,train,train,https://www.flickr.com/photos/131169388@N07/16941002035/,George Gehring,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e66de75a9f3eb4d9,train,test,https://www.flickr.com/photos/amlamster/6608865637,Alexis Lamster,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e79e12ff94b46233,train,train,https://www.flickr.com/photos/shaunwoods/3620766526,The Shaun Woods,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e8564c9adadec5e7,train,train,https://www.flickr.com/photos/applesnpearsau/12197671116,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e8b1e427d08bb6fc,train,train,https://www.flickr.com/photos/petyosi/6460531613/,Petyo Ivanov,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e8c788e92091d1b5,train,test,https://www.flickr.com/photos/kkendall/3683036125,K. Kendall,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e912ba0c008c63ea,train,train,https://www.flickr.com/photos/pviojoenchile/3665810981,Pablo Viojo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e97ea7fdb2af746e,train,validation,https://www.flickr.com/photos/henry_hemming/21893185415,Henry Hemming,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ea253b194255032a,train,test,https://www.flickr.com/photos/stuartwebster/5653913948,Stuart Webster,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ebc3554c84d7cef4,train,train,https://www.flickr.com/photos/pix/13997577032,FriedArt,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ec19596a58d4b977,train,test,https://www.flickr.com/photos/30360780@N02/4942915760,sushi♥ina,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ec27531967696a52,train,test,https://www.flickr.com/photos/exfordy/415917305,Brian Snelson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ec3114e1ae661c62,train,train,https://www.flickr.com/photos/schoko-riegel/16362789153,Bodo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ecde5ba3f794c582,train,train,https://www.flickr.com/photos/yvonsita/7981278370,Yvonne Esperanza,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+edad07c0a9c89b6b,train,train,https://www.flickr.com/photos/kamcmillan/21307394045,Ken McMillan,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+edd7d5160f7e8f7d,train,train,https://www.flickr.com/photos/personalcreations/14888880897,Personal Creations,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ee066cfc214185cb,train,validation,https://www.flickr.com/photos/picofarad-org/2112575431,Karl-Martin Skontorp,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ee0a0b6a61419dfb,train,train,https://www.flickr.com/photos/samit4me/6194396387,Samuel Sharpe,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ee636ec5367dc00d,train,train,https://www.flickr.com/photos/ericrosenbaum/7172325330,Eric Rosenbaum,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+eea705fe53278382,train,train,https://www.flickr.com/photos/gonmi/11481881003,Nacho,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f095d0ea8458a5b0,train,train,https://www.flickr.com/photos/applesnpearsau/12197298403,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f0963675d79b4689,train,train,https://www.flickr.com/photos/applesnpearsau/16427856726,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f0b6ea3487c300ba,train,test,https://www.flickr.com/photos/highlander411/2124899077,Don Richards,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f0de49cb319b79f6,train,test,https://www.flickr.com/photos/35168673@N03/5609790473,tiffany terry,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f0f7bbb186ba2c15,train,validation,https://www.flickr.com/photos/kables/8776207,Kris,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f2e56126f98a24d1,train,train,https://www.flickr.com/photos/span112/5369200632,Jinx!,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f32fc9377ed04e02,train,train,https://www.flickr.com/photos/chaselindberg/4424409631,Chase Lindberg,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f346dc7d8aa07c24,train,train,https://www.flickr.com/photos/domtom/232546097,e900,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f34aa81dac316e5c,train,train,https://www.flickr.com/photos/applesnpearsau/19618938584,Apple and Pear Australia Ltd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f35e9a47de77e2de,train,train,https://www.flickr.com/photos/santaolalla/6878237542,David Santaolalla,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f39955f737987205,train,train,https://www.flickr.com/photos/jimmybrown/6898435877,jimmy brown,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f3c663da713dbcd8,train,train,https://www.flickr.com/photos/robbertholf/15920581284,Rob Bertholf,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f5279bf99dd7ad1d,train,train,https://www.flickr.com/photos/joshhikes/5015612577,joshhikes,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f599aa9f741ac5cc,train,test,https://www.flickr.com/photos/slightlyeverything/7685364860,kate hiscock,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f6725f485ee2c959,train,validation,https://www.flickr.com/photos/markusspiske/14376191135,Markus Spiske,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f6d34821b46844bd,train,test,https://www.flickr.com/photos/dacheket/4410651930,Happy Come,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f6d53db987f44d94,train,train,https://www.flickr.com/photos/riggenransom/4003756414,mriggen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f6d564bd1a412584,train,validation,https://www.flickr.com/photos/carole_grogloth_molokai_hawaii/8520463134,Carole Grogloth,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f72bec62ea327958,train,train,https://www.flickr.com/photos/viclic/270461092,Victoria Rachitzky Hoch,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f7e81cf48de05419,train,validation,https://www.flickr.com/photos/robandstephanielevy/2810009711,Rob and Stephanie Levy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f7fea5f364e984c0,train,test,https://www.flickr.com/photos/featheredtar/2304915163,Joel Penner,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f873cabc40a32cb3,train,test,https://www.flickr.com/photos/sporkist/3828135161,Taz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f88174133fa40e77,train,train,https://www.flickr.com/photos/30cent_banana/99720596,30cent_banana,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f8f23bc567f58538,train,train,https://www.flickr.com/photos/joyosity/3301843552,Joy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f9b68a97bb0ae6c7,train,train,https://www.flickr.com/photos/blumenbiene/6146386533,Maja Dumat,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+faa0453ecfeb8ade,train,validation,https://www.flickr.com/photos/benhusmann/3825142724,Ben Husmann,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fab4600fdc2b48b7,train,validation,https://www.flickr.com/photos/watershedpost/22145863808,Watershed Post,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fbdc731f2043485a,train,validation,https://www.flickr.com/photos/jayneandd/5543345350,jayneandd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fc6c0f373d8341cd,train,train,https://www.flickr.com/photos/moe/15123843871/,Stephan Mosel,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fd6c876f9eb08216,train,train,https://www.flickr.com/photos/ranna/8128318565,Madison Scott-Clary,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fe545aa31a3144d5,train,train,https://www.flickr.com/photos/oliverdodd/3196628350,oliver.dodd,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+feccdecc31bac7d8,train,train,https://www.flickr.com/photos/danielbye/15908691448,Daniel Bye,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ff3e3f98de225575,train,validation,https://www.flickr.com/photos/mjhagen/8286036531,Mingo Hagen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0157672fdddcc3b7,audit-107,test,https://www.flickr.com/photos/flora1/47187462,FLORA1,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01d8543e5b0999d7,audit-107,test,https://www.flickr.com/photos/vijay_chennupati/20677286775,vijay chennupati,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+01e0c5a9e96c3de4,audit-107,test,https://www.flickr.com/photos/nexus_icon/2420997185,Christian Cable,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+04806dcd6ad350a4,audit-107,test,https://www.flickr.com/photos/99624358@N00/4290929348/,Heath Alseike,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+057680511b3aa875,audit-107,test,https://www.flickr.com/photos/balladist/1671137293,erin leigh mcconnell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+05eeb31409216f2d,audit-107,test,https://www.flickr.com/photos/usaghumphreys/7111973293,USAG- Humphreys,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+067812a5d3becded,audit-107,test,https://www.flickr.com/photos/sfbaywalk/7786759036/,sfbaywalk,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+07a1a6b39a37faf1,audit-107,test,https://www.flickr.com/photos/ana_carrington/5898165761,Ana Rodríguez  Carrington,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0897dcfae16e280f,audit-107,test,https://www.flickr.com/photos/mauitime/4915362622,Jen Russo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+099fba0e6bb29189,audit-107,test,https://www.flickr.com/photos/sass_face/4637212947,laura burns,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0a2cf6414303fd7a,audit-107,test,https://www.flickr.com/photos/tupwanders/2482920628,tup wanders,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0a664427bdf3ca95,audit-107,test,https://www.flickr.com/photos/jessesteele/21249387028,Jesse Steele,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0abb7300756b81cd,audit-107,test,https://www.flickr.com/photos/usdagov/6831904071,U.S. Department of Agriculture,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0b6c95f4c4e51391,audit-107,test,https://www.flickr.com/photos/dwhartwig/3412602366,Daniel Hartwig,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0d28f8278d96f417,audit-107,test,https://www.flickr.com/photos/digitpedia/5164370564,DigitPedia Gadgets,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0e2ee57e7d024e5a,audit-107,test,https://www.flickr.com/photos/kickthebeat/15744804313,keri.,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+0e68bd3b55c4fdf9,audit-107,test,https://www.flickr.com/photos/ayk/6848069,ayako,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+10a5636ade1f9999,audit-107,test,https://www.flickr.com/photos/knottyboywayne/3998460705,Wayne Noffsinger,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+129905a6f2fc7a88,audit-107,test,https://www.flickr.com/photos/anakbrunei/6728765979,Reedz Malik,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1728d21250810cb8,audit-107,test,https://www.flickr.com/photos/seamus_walsh/3239076550,Seamus Walsh,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+184917e67e783288,audit-107,test,https://www.flickr.com/photos/slippyd/8384912053,Slipp D. Thompson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1879be965c8d3366,audit-107,test,https://www.flickr.com/photos/t-r-c/3198133953,t r c,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+189ca57622f3aaaa,audit-107,test,https://www.flickr.com/photos/127921325@N03/15104227529,Simon Huntley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+18ba870c55ab42d3,audit-107,test,https://www.flickr.com/photos/allagashbrewing/9614537599,Allagash Brewing,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1c43591a4cbee1ab,audit-107,test,https://www.flickr.com/photos/yotut/3918055738,YoTuT,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1d017ebdb4f2f93d,audit-107,test,https://www.flickr.com/photos/8363028@N08/2987099837,"DeusXFlorida (9,099,774 views) - thanks guys!",https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+1e2ce333da1a77ac,audit-107,test,https://www.flickr.com/photos/maguisso/1028050063,Luis Villa del Campo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+212f29ce83ba711b,audit-107,test,https://www.flickr.com/photos/editor/14879752747,Bart Everson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2461005b8c88c6c0,audit-107,test,https://www.flickr.com/photos/artbystevejohnson/4975174877,Steve Johnson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+24999aa3bcae9ddc,audit-107,test,https://www.flickr.com/photos/66247493@N00/7707946150,raven seen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+29f96b8c5a827b34,audit-107,test,https://www.flickr.com/photos/juhakettunen/15405526207,Juha Kettunen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+2f3a58f09ce11d80,audit-107,test,https://www.flickr.com/photos/vscript/9219839411,Vee Satayamas,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+30040e73f89ee273,audit-107,test,https://www.flickr.com/photos/26326001@N08/10231201623,flippinyank,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+30b098954525997b,audit-107,test,https://www.flickr.com/photos/agriculturasp/5255885375,Secretaria de Agricultura e Abastecimento,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+312d39c24de6d7dd,audit-107,test,https://www.flickr.com/photos/hulagway/6031837806,whologwhy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+32324f3c390438a9,audit-107,test,https://www.flickr.com/photos/bmmetz/15021087340,Miss Média,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3324a0b9296c958c,audit-107,test,https://www.flickr.com/photos/tabor-roeder/14526478888,Phil Roeder,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+339bc43b103c4b3a,audit-107,test,https://www.flickr.com/photos/wurglitsch/2072111942,Rinaldo Wurglitsch,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+34636982e525568b,audit-107,test,https://www.flickr.com/photos/mihalorel/10164544604,Михал Орела,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3467717582b62e12,audit-107,test,https://www.flickr.com/photos/tkaige/7334424692,tkaige,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3594006294bcb18a,audit-107,test,https://www.flickr.com/photos/llstalteri/5045257549,Lori L. Stalteri,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+376a7f6c5191845d,audit-107,test,https://www.flickr.com/photos/feathers/3406158882/,calebo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+384af308873b7f63,audit-107,test,https://www.flickr.com/photos/vinothchandar/5612099123,Vinoth Chandar,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+38f179531c8677e0,audit-107,test,https://www.flickr.com/photos/syamktr/3777601220,syam,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3cdd7eb2bd141244,audit-107,test,https://www.flickr.com/photos/cedwardmoran/3247906210,Chris,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+3d29662970a70658,audit-107,test,https://www.flickr.com/photos/basheertome/15532204941,Basheer Tome,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4743a4cea3537ea7,audit-107,test,https://www.flickr.com/photos/edkohler/579239770,edkohler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4b596dc8ee2c0a9b,audit-107,test,https://www.flickr.com/photos/whatleydude/9465999874,whatleydude,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+55bdf27951e424a3,audit-107,test,https://www.flickr.com/photos/51047615@N06/6943061200,Kitchen Life of a Navy Wife,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+578cf0b5be3ce649,audit-107,test,https://www.flickr.com/photos/santarosa/77347121/,SantaRosa OLD SKOOL,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5a3d0e27dfa679b9,audit-107,test,https://www.flickr.com/photos/franciscodelossantos/4908632011,Frank Hemme,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5be0fd50d5e71f94,audit-107,test,https://www.flickr.com/photos/appleciderbenefits/6818225774,Apple Cider,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+5de3ff07c845622e,audit-107,test,https://www.flickr.com/photos/humblog/20333089803,Bob Doran,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+658e199169360a6e,audit-107,test,https://www.flickr.com/photos/edkohler/579208537,edkohler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+66d425c505456a67,audit-107,test,https://www.flickr.com/photos/nickhubbard/8118985972,Nick Hubbard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+67df5ace00052cc1,audit-107,test,https://www.flickr.com/photos/dpstyles/4462800934,dennis crowley,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6c4668472d6c3d51,audit-107,test,https://www.flickr.com/photos/vanillaandlaceblog/5219767013,Abi Porter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6f617c67c3d6ec02,audit-107,test,https://www.flickr.com/photos/justin_kern/6739810837/,Justin Kern,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7036a38d3e2a76f5,audit-107,test,https://www.flickr.com/photos/franzschuier/16842068933,Franz Schuier,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+70887fdeae8c46af,audit-107,test,https://www.flickr.com/photos/sweetango/4942508108,SweeTango,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+752f69f1178c6106,audit-107,test,https://www.flickr.com/photos/rapidtravelchai/20697816214,Stefan Krasowski,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7c16da96f0c4fc93,audit-107,test,https://www.flickr.com/photos/bentavener/9448981650/,Ben Tavener,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7d3cc618868531a1,audit-107,test,https://www.flickr.com/photos/jessicareeder/15488846925/,J.H. Fearless,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+7fc9bb0aa9f9bbc1,audit-107,test,https://www.flickr.com/photos/dominicspics/4625592521,Dominic Alves,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+82c6431f2a0503ae,audit-107,test,https://www.flickr.com/photos/edkohler/579207895,edkohler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+834d0f61e64b8762,audit-107,test,https://www.flickr.com/photos/mrsdkrebs/15062649927/,Denise Krebs,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+89f0df74e12e89e0,audit-107,test,https://www.flickr.com/photos/bobjudge/2420478813,Robert Judge,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8b4fe8fbf2d203e8,audit-107,test,https://www.flickr.com/photos/46486132@N08/5595458190,Nicu Farcaş,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8d84b5130f87f6c2,audit-107,test,https://www.flickr.com/photos/martakat/13447424513,martakat83,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+901bc72b9b44a5b8,audit-107,test,https://www.flickr.com/photos/ewan_traveler/5922005025,ewan traveler,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+90a22829deeca734,audit-107,test,https://www.flickr.com/photos/jessicamullen/7532557322,jessica mullen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9184c6aadc454cd0,audit-107,test,https://www.flickr.com/photos/18377227@N00/17113873831,hyacinth50,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+934c864a0d8ffb17,audit-107,test,https://www.flickr.com/photos/garysoup/1343941307,Gary Stevens,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+96ddbb92f308e6f6,audit-107,test,https://www.flickr.com/photos/epredator/20866882478,Ian Hughes,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+96e2cb6ac3f2ae83,audit-107,test,https://www.flickr.com/photos/37052710@N08/3710055340,Gwenddolen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9801bfb0680418f5,audit-107,test,https://www.flickr.com/photos/briangratwicke/5624602223,Brian Gratwicke,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+98b15b51defdea3e,audit-107,test,https://www.flickr.com/photos/tim_and_selena/1405349662,Tim &amp; Selena Middleton,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a2c191f79596e44e,audit-107,test,https://www.flickr.com/photos/clotee_allochuku/14238606663,Clotee Allochuku,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a2ce9ca54a8a546a,audit-107,test,https://www.flickr.com/photos/amylovesyah/2973649998/,Amy,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a52b60988f815615,audit-107,test,https://www.flickr.com/photos/jogibaer2/5158025109,JogiBaer2,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a63d8eb20c600a01,audit-107,test,https://www.flickr.com/photos/sivart13/5213869118,Travis Grathwell,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a862dd2b07bf0814,audit-107,test,https://www.flickr.com/photos/cocoinzenl/2331086764,Coralie Ferreira,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ab6aeebe7b801739,audit-107,test,https://www.flickr.com/photos/superwebdeveloper/4057105887,MartialArtsNomad.com,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ba5d7e95ed778763,audit-107,test,https://www.flickr.com/photos/su-may/20604866810,Su--May,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c889637064787a04,audit-107,test,https://www.flickr.com/photos/brendan-c/3842027522,Brendan C,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c8aeeb234241cf87,audit-107,test,https://www.flickr.com/photos/nickhubbard/14461062199,Nick Hubbard,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cb8e3685dbdde829,audit-107,test,https://www.flickr.com/photos/bw-art/8163937631,Peter Moons,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+cd5d140218805739,audit-107,test,https://www.flickr.com/photos/u-suke/8441130574,Yusuke Kawasaki,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+commons-18217757,audit-107,test,https://commons.wikimedia.org/wiki/File:Some_Ripe_Bananas.jpg,Jon Griffin Jr.,https://creativecommons.org/licenses/by-sa/3.0,,Ручная экземплярная разметка команды
+commons-27750372,audit-107,test,https://commons.wikimedia.org/wiki/File:Pears_-_fruits_2.jpg,Unuplusunu,https://creativecommons.org/licenses/by-sa/3.0,,Ручная экземплярная разметка команды
+commons-48523948,audit-107,test,https://commons.wikimedia.org/wiki/File:Ripe-bananas.jpg,MartinThoma,http://creativecommons.org/publicdomain/zero/1.0/deed.en,,Ручная экземплярная разметка команды
+commons-97955065,audit-107,test,https://commons.wikimedia.org/wiki/File:A_bowl_of_Comice_pears.jpg,Whoisjohngalt,https://creativecommons.org/licenses/by-sa/4.0,,Ручная экземплярная разметка команды
+d01f46e32ecb4188,audit-107,test,https://www.flickr.com/photos/fishermansdaughter/5089418435,fishermansdaughter,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d598455a2af52b07,audit-107,test,https://www.flickr.com/photos/theaudiochick/3862682197,Gwen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d71735b1da9dc593,audit-107,test,https://www.flickr.com/photos/68618781@N07/15647573985,Adeola790,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+daa35aeabd5a684a,audit-107,test,https://www.flickr.com/photos/clemson/3078648060,Clemson,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+db9fc6a18c4babef,audit-107,test,https://www.flickr.com/photos/shanjeniah/9509729019,Shan  Jeniah Burton,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dd7e56848a459408,audit-107,test,https://www.flickr.com/photos/nicholas_t/9385042655,Nicholas A. Tonelli,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e09843e6477b6292,audit-107,test,https://www.flickr.com/photos/bdebaca/375951831,José Luis Ruiz,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e402e91f72149790,audit-107,test,https://www.flickr.com/photos/23374402@N02/5476182349,kmare,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ea7316e0961388c7,audit-107,test,https://www.flickr.com/photos/thecabaretvoltaire/140478301,Cabaret Voltaire,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+eb10a67823ea8148,audit-107,test,https://www.flickr.com/photos/biodivlibrary/16524124234,Biodiversity Heritage Library,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ecfccca39bd642b6,audit-107,test,https://www.flickr.com/photos/51792270@N03/15681350463,twintiger007,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f2c76a0167957276,audit-107,test,https://www.flickr.com/photos/randychiu/4070424979,randychiu,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f6bdf51cfc99165e,audit-107,test,https://www.flickr.com/photos/johannesfreund/2889764359,Johannes Freund,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fa41bc94efed37b6,audit-107,test,https://www.flickr.com/photos/marcelomdrs/1046657632,Marcelo Medeiros,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fe34a9a5afb8e712,audit-107,test,https://www.flickr.com/photos/nnova/2804118104,Nicolas Nova,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+27612ebdab64edb5,audit-32,test,https://www.flickr.com/photos/k9d/11587372745,j bizzie,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+48c64de65f175030,audit-32,test,https://www.flickr.com/photos/isaleal/2297319151,isaleal,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+4a1d38b90f2b8c95,audit-32,test,https://www.flickr.com/photos/misbehave/6134624057,Karen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+58502926ff03905a,audit-32,test,https://www.flickr.com/photos/gpaumier/6155882228,Guillaume Paumier,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6116faf150851cbb,audit-32,test,https://www.flickr.com/photos/yassef/3630198521,Yassef Briceño García,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+634e4386608b6dd9,audit-32,test,https://www.flickr.com/photos/rhosoi/35313188,Ryosuke Hosoi,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6356bc42135eaeb5,audit-32,test,https://www.flickr.com/photos/rayb777/19274646452,rayb777,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+63c3715137ac75b3,audit-32,test,https://www.flickr.com/photos/palingzp/2238476883,Emanuello Brigant,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+6588c7e400ff6f42,audit-32,test,https://www.flickr.com/photos/sheila_sund/9697790732,Sheila Sund,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+68c2b7fa454da837,audit-32,test,https://www.flickr.com/photos/empracht/3179267871,Emily Allen,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+69ada6e82c8553d9,audit-32,test,https://www.flickr.com/photos/kudumomo/5886800854,momo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8ae06402d75b828a,audit-32,test,https://www.flickr.com/photos/jimg944/9298310404,Jim G,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8b072310e73add00,audit-32,test,https://www.flickr.com/photos/30268276@N07/5832725953,korbé,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8b1f99cb04688fef,audit-32,test,https://www.flickr.com/photos/67527337@N00/3077340207,Sameer Burle,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8e6716ad6cc01e60,audit-32,test,https://www.flickr.com/photos/audreyjm529/190287451,Audrey,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+8fd721dfe65db725,audit-32,test,https://www.flickr.com/photos/ink_mama/6619947073,Amber DeGrace,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9e0b49996070d135,audit-32,test,https://www.flickr.com/photos/themensp/2084462166,Mononc&#x27; Paul,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+9eac9264813026c5,audit-32,test,https://www.flickr.com/photos/inmobili-ariascamargo/8297910458,Quelverd Arias Camargo,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+a7c49f9927508cc9,audit-32,test,https://www.flickr.com/photos/_temaki_/5219077389,temaki,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ab040701c5a3bd27,audit-32,test,https://www.flickr.com/photos/zjemptv/4433366357,Zinnia Jones,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+b38aa4f660157710,audit-32,test,https://www.flickr.com/photos/nessbypost/6891336971,Vanessa Ness,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+c73f208df3c96d07,audit-32,test,https://www.flickr.com/photos/nexus2006/6012060869,Krishna,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d209a309781b3787,audit-32,test,https://www.flickr.com/photos/danoff/4171168627,Charles J Danoff,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d4d0ed77f75af8e1,audit-32,test,https://www.flickr.com/photos/crestedcrazy/140352454,Sheri Terris,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+d69c1f6b57b305de,audit-32,test,https://www.flickr.com/photos/petrifiedforestnps/16294131481,Petrified Forest,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+ddde9539f854c1d6,audit-32,test,https://www.flickr.com/photos/capture-creation/20652804449,Patrick Bombaert,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+dee6f6e1a0c26bac,audit-32,test,https://www.flickr.com/photos/carolinegagne/6827130336,Caroline Gagné,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e258b7dbe534bc7b,audit-32,test,https://www.flickr.com/photos/dvortygirl/8330443425,Dvortygirl,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+e8ae2612058aa6ee,audit-32,test,https://www.flickr.com/photos/39685850@N05/3654344147,~*~Phylli~*~,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f4e504fef1a3311b,audit-32,test,https://www.flickr.com/photos/travellingslacker/8515984296,Travelling Slacker,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+f88d668eba4718e0,audit-32,test,https://www.flickr.com/photos/stoic1/2797217439,Richard Lewis,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+fa18e35a0def0b4f,audit-32,test,https://www.flickr.com/photos/gruenemann/5330730670,John W. Schulze,https://creativecommons.org/licenses/by/2.0/,,Open Images V7 download catalog
+commons-108698927,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Apples_and_pears_(50418654747).jpg,"JuliaC2006 from Rochester, UK",https://creativecommons.org/licenses/by/2.0,,Team manual fruit instance review
+commons-138656761,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Frutas_manzanas_y_peras.jpg,Susana Alonso,https://creativecommons.org/licenses/by-sa/4.0,,Team manual fruit instance review
+commons-156192646,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Fruits_in_bowl_oranges_lime_apples_(2).jpg,Gerardolagunes,http://creativecommons.org/publicdomain/zero/1.0/deed.en,,Team manual fruit instance review
+commons-170598311,audit-mixed,test,https://commons.wikimedia.org/wiki/File:A_few_fruits_in_the_basket.jpg,Fitrah 9131,https://creativecommons.org/licenses/by/3.0,,Team manual fruit instance review
+commons-189902767,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Fruit_Bowl_(4880797613).jpg,"David Lenker from McMinnville, USA",https://creativecommons.org/licenses/by/2.0,,Team manual fruit instance review
+commons-24272393,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Fruit-49740_bananas_apples_tangerines_-_Hans_Braxmeier.jpg,Hans Braxmeier,http://creativecommons.org/publicdomain/zero/1.0/deed.en,,Team manual fruit instance review
+commons-25193720,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Apple_and_pear.jpg,Yves Geissbühler,http://creativecommons.org/publicdomain/zero/1.0/deed.en,,Team manual fruit instance review
+commons-26890623,audit-mixed,test,https://commons.wikimedia.org/wiki/File:%C3%86ble_og_bananer_(4623303489).jpg,"cyclonebill from Copenhagen, Denmark",https://creativecommons.org/licenses/by-sa/2.0,,Team manual fruit instance review
+commons-29268186,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Fruit_serves.jpg,A8younan,https://creativecommons.org/licenses/by-sa/3.0,,Team manual fruit instance review
+commons-30170175,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Bowl_of_fruit.jpg,PaulCharlesSmith,https://creativecommons.org/licenses/by-sa/3.0,,Team manual fruit instance review
+commons-63545595,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Apple_and_Pear_(6141180).jpg,bongo vongo,https://creativecommons.org/licenses/by-sa/2.0,,Team manual fruit instance review
+commons-77207061,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Apple_and_Orange.jpg,Usamasaad,https://creativecommons.org/licenses/by-sa/4.0,,Team manual fruit instance review
+commons-87503226,audit-mixed,test,https://commons.wikimedia.org/wiki/File:Fresh_Summer_Fruits_in_Dish_(48405356437).jpg,Dejan Krsmanovic,https://creativecommons.org/licenses/by/2.0,,Team manual fruit instance review

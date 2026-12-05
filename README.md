@@ -12,6 +12,7 @@
 
 - [Модельный комплект v2.1 с весами, SHA-256 и контрольными кадрами](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1)
 - [Презентация в PowerPoint и PDF](https://github.com/Grigoriy5544/hakaton/releases/tag/app-v2.1-rc1)
+- [Источник каждой фотографии обучения и оценки, включая контрольные кадры](docs/photo-sources.md)
 - [Подключение и контрольный CLI](docs/integration-v2.md) · [Руководство по приложению](docs/app.md) · [Архитектура](docs/architecture.md) · [Данные и качество модели](docs/experiment-11s-expansion.md)
 
 ## Запуск приложения
