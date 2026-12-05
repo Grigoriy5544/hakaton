@@ -30,6 +30,8 @@ class DetectorConfig:
     nms_iou: float
     max_det: int
     device: str
+    class_confidence: dict[str, float] | None = None
+    cross_class_iou: float | None = None
 
 
 def read_config(path: Path = CONFIG_PATH) -> DetectorConfig:
@@ -45,6 +47,13 @@ def read_config(path: Path = CONFIG_PATH) -> DetectorConfig:
             raise ValueError("некорректные настройки инференса")
         if len(config.weights_sha256) != 64:
             raise ValueError("нужна контрольная сумма SHA-256 весов")
+        if config.class_confidence is not None and (
+            set(config.class_confidence) != set(CLASSES)
+            or any(not COLLECTION_CONFIDENCE <= score <= 1 for score in config.class_confidence.values())
+        ):
+            raise ValueError("нужны допустимые пороги уверенности для всех четырёх классов")
+        if config.cross_class_iou is not None and not 0 < config.cross_class_iou <= 1:
+            raise ValueError("cross_class_iou вне допустимого диапазона")
         return config
     except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError) as error:
         raise DetectorError(f"Конфигурация детектора {path}: {error}") from error
@@ -91,8 +100,31 @@ def predict(model, image, *, imgsz, nms_iou, max_det, device):
     return sorted(detections, key=lambda d: (-d["confidence"], d["class_id"], d["bbox_xyxy"]))
 
 
-def build_result(image, candidates, confidence, model_version):
-    detections = [d for d in candidates if d["confidence"] >= confidence]
+def box_iou(a, b):
+    ax0, ay0, ax1, ay1 = a
+    bx0, by0, bx1, by1 = b
+    overlap = max(0, min(ax1, bx1) - max(ax0, bx0)) * max(0, min(ay1, by1) - max(ay0, by0))
+    union = (ax1-ax0)*(ay1-ay0) + (bx1-bx0)*(by1-by0) - overlap
+    return overlap / union if union else 0
+
+
+def keep_candidates(candidates, confidence, class_confidence=None, cross_class_iou=None):
+    """Apply the configured thresholds and remove near-identical cross-class boxes."""
+    filtered = [d for d in candidates if d["confidence"] >=
+                (class_confidence[d["label"]] if class_confidence is not None else confidence)]
+    if cross_class_iou is None:
+        return filtered
+    keep = []
+    for candidate in sorted(filtered, key=lambda d: -d["confidence"]):
+        if not any(other["label"] != candidate["label"] and
+                   box_iou(candidate["bbox_xyxy"], other["bbox_xyxy"]) >= cross_class_iou
+                   for other in keep):
+            keep.append(candidate)
+    return keep
+
+
+def build_result(image, candidates, confidence, model_version, class_confidence=None, cross_class_iou=None):
+    detections = keep_candidates(candidates, confidence, class_confidence, cross_class_iou)
     counts = dict.fromkeys(CLASSES, 0)
     for detection in detections:
         counts[detection["label"]] += 1
@@ -133,4 +165,5 @@ def detect(image: Image.Image) -> dict:
             raise
         except Exception as error:
             raise DetectorError(f"Ошибка запуска модели: {error}") from error
-    return build_result(image, candidates, config.confidence, config.model_version)
+    return build_result(image, candidates, config.confidence, config.model_version,
+                        config.class_confidence, config.cross_class_iou)
