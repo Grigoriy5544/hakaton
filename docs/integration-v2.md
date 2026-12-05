@@ -4,7 +4,7 @@
 
 ## Установка
 
-Скачайте архив и `SHA256SUMS` из [приватного релиза модели](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). Положите оба файла в `data/model-download/` внутри клона. Если установлен GitHub CLI, скачайте их командой ниже.
+Скачайте архив и `SHA256SUMS` из [релиза модели](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). Положите оба файла в `data/model-download/` внутри клона. Если установлен GitHub CLI, скачайте их командой ниже.
 
 ```sh
 gh release download fruit-yolo11s-v2.1 --repo Grigoriy5544/hakaton --pattern fruit-yolo11s-v2.1-handoff.zip --pattern SHA256SUMS --dir data/model-download
