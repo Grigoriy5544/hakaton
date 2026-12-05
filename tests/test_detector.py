@@ -3,7 +3,7 @@ import io
 import pytest
 from PIL import Image, UnidentifiedImageError
 
-from fruit_cv import DetectorError
+from fruit_cv import DetectorError, detector
 from fruit_cv.cli import run_batch
 from fruit_cv.detector import build_result, read_config
 from fruit_cv.images import load_image
@@ -47,6 +47,46 @@ def test_threshold_and_zero_counts():
     assert result["counts"] == {"apple": 0, "banana": 0, "pear": 1, "orange": 0}
     assert result["detections"] == [bbox]
     assert build_result(frame, [bbox], 0.9, "test")["detections"] == []
+
+
+def test_shared_detector_uses_selected_config(tmp_path, monkeypatch):
+    requested = tmp_path / "model.yaml"
+    selected = []
+
+    def load(path):
+        selected.append(path)
+        config = detector.DetectorConfig(
+            weights=tmp_path / "model.pt", weights_sha256="0" * 64, model_version="selected-v2",
+            imgsz=800, confidence=0.48, nms_iou=0.60, max_det=100, device="cpu",
+        )
+        return object(), config, None
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv(detector.CONFIG_ENV, requested.name)
+    monkeypatch.setattr(detector, "_load_detector", load)
+    monkeypatch.setattr(detector, "predict", lambda *args, **kwargs: [])
+    Image.new("RGB", (10, 20)).save(tmp_path / "empty.png")
+    result = run_batch(tmp_path)[0]["result"]
+    assert result == detector.detect(load_image(tmp_path / "empty.png"))
+    assert result["model_version"] == "selected-v2"
+    assert selected == [requested.resolve(), requested.resolve()]
+
+
+def test_banana_refinement_resolves_only_a_bunch_conflict():
+    def detection(label, bounds, confidence):
+        return {"label": label, "class_id": detector.CLASS_IDS[label],
+                "bbox_xyxy": bounds, "confidence": confidence}
+
+    left = detection("banana", [0, 2, 9, 8], 0.46)
+    middle = detection("banana", [8, 1, 21, 17], 0.37)
+    right = detection("banana", [20, 2, 27, 8], 0.51)
+    false_pear = detection("pear", [8, 1, 22, 17], 0.67)
+    true_pear = detection("pear", [30, 2, 39, 12], 0.78)
+    primary = [true_pear, false_pear, {**right, "confidence": 0.65}]
+
+    assert detector.refine_banana_bunch(primary, [middle], 0.34, 0.55) == primary
+    actual = detector.refine_banana_bunch(primary, [left, middle, right], 0.34, 0.55)
+    assert actual == [true_pear, right, left, middle]
 
 
 def test_batch_keeps_empty_images_and_damaged_files(tmp_path, monkeypatch):
