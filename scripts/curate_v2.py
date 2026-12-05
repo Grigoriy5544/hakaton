@@ -131,10 +131,13 @@ def select(split):
     print(split, Counter(r["group"] for r in catalog))
 
 
-def sheets(split):
-    out=ROOT/"review"
+def sheets(split, root=ROOT, catalog=None, combine_backgrounds=False):
+    out=root/"review"
     out.mkdir(exist_ok=True)
-    records=load_json(ROOT/f"{split}-candidates.json")
+    records=load_json(catalog or root/f"{split}-candidates.json")
+    if combine_backgrounds:
+        records = [row if row["annotations"]["boxes"] else {**row, "group": "background"}
+                   for row in records]
     font=ImageFont.load_default(size=13)
     for group in dict.fromkeys(r["group"] for r in records):
         group_rows=[(i,r) for i,r in enumerate(records) if r["group"]==group]
@@ -144,7 +147,7 @@ def sheets(split):
             draw=ImageDraw.Draw(cnv)
             for j,(idx,row) in enumerate(page):
                 left,top=(j%5)*237,(j//5)*174
-                path=ROOT/"photos"/f"{row['id']}.jpg"
+                path=root/"photos"/f"{row['id']}.jpg"
                 if not path.exists():
                     draw.text((left+3,top+150),f"{idx}  missing",fill="black",font=font)
                     continue
