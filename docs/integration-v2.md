@@ -61,19 +61,30 @@ uv run --locked python -m scripts.check_batch --input data/fruit-yolo11s-v2.1/ch
 
 ## Конкурсный прогон
 
-Разместите 100 официальных JPEG/PNG в `data/competition/`. С установленным профилем v2.1 выполните обе команды.
+Фактически полученный архив `to_test` содержит 367 изображений. Распакуйте его и передайте каталог `to_test/images` в обе команды. Запускайте их из корня проекта с весами из релиза.
 
-```sh
-uv run --locked python -m fruit_cv.cli --input data/competition --output results/competition-v2.1.json
-uv run --locked python -m scripts.check_batch --input data/competition --output results/competition-v2.1.json
+В macOS и Linux:
+
+```bash
+export FRUIT_CV_CONFIG=configs/detector-v2.yaml
+uv run --locked python -m fruit_cv.cli --input to_test/images --output results/competition-v2.1.json
+uv run --locked python -m scripts.check_batch --input to_test/images --output results/competition-v2.1.json --count 367
 ```
 
-Проверка сверяет комплектность, имена, статусы и версию модели. Перед передачей файла сверяйте формат с требованиями организаторов.
+В Windows (PowerShell):
+
+```powershell
+$env:FRUIT_CV_CONFIG = "configs/detector-v2.yaml"
+uv run --locked python -m fruit_cv.cli --input to_test/images --output results/competition-v2.1.json
+uv run --locked python -m scripts.check_batch --input to_test/images --output results/competition-v2.1.json --count 367
+```
+
+Проверка сверяет имена, количество, статусы и версию модели. Результат CLI имеет внутренний формат приложения. При передаче следуйте формату, который выдали организаторы, и сохраняйте предсказания для всех входных кадров. [Фактический результат и метрики](competition-results.md).
 
 ## Что проверяет исправление
 
-Основной YOLO11s использует размер 640 px, confidence 0,48 и NMS IoU 0,60. Если основной детектор нашёл грушу, второй YOLO11s проверяет бананы. Коррекция срабатывает при двух или более бананах с уверенностью от 0,34 и пересечении хотя бы одного из них с рамкой груши при IoU ≥ 0,55. Пересекающиеся рамки первого прохода удаляются, а общая структура результата остаётся прежней.
+Основной YOLO11s использует размер 640 px, confidence 0,48 и NMS IoU 0,60. Если основной детектор нашёл грушу, второй YOLO11s проверяет бананы. Коррекция срабатывает при двух или более бананах с уверенностью от 0,34 и пересечении хотя бы одного из них с рамкой груши при IoU ≥ 0,55. Первый проход убирает конфликтующие рамки груш, а также рамки бананов, дублирующие кандидатов второго прохода при IoU ≥ 0,50.
 
 На контрольной связке предыдущий кандидат возвращал одну грушу. v2.1 возвращает три отдельные рамки бананов. На 239 отложенных фото из четырёх наборов исправление сохранило прежние детекции и счётчики. На внутренней валидации улучшило один кадр, с 65 до 66 точных кадров из 98. Рамки и счётчики из этих наборов описаны в отчёте релиза.
 
-Модель обучена на публичных фото [Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html) и [DFV16](https://doi.org/10.5281/zenodo.22783222). По каждому кадру доступны автор, лицензия и исходная публикация. Полные исходные записи лежат в `dataset-provenance.zip` внутри комплекта. [Реестр фотографий](photo-sources.md) · [Отчёт основного эксперимента](experiment-11s-expansion.md).
+Модель обучена на публичных фото [Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html) и [DFV16](https://doi.org/10.5281/zenodo.22783222). По каждому кадру доступны автор, лицензия и исходная публикация. Полные исходные записи лежат в `dataset-provenance.zip` внутри комплекта. [Реестр фотографий](photo-sources.md) · [Отчёт основного эксперимента](experiment-11s-expansion.md) · [Команды и журнал обучения](training-v2.md).
